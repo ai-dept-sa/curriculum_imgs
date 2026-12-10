@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The edit table fills along one path</title>
+<desc id="d">Five rows and six columns. The cheapest path runs from the top left to the bottom right.</desc>
+<rect width="640" height="460" fill="#ffffff"/>
+<rect x="200" y="100" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="260" y="100" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="320" y="100" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="380" y="100" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="440" y="100" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="500" y="100" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="200" y="160" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="260" y="160" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="320" y="160" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="380" y="160" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="440" y="160" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="500" y="160" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="200" y="220" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="260" y="220" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="320" y="220" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="380" y="220" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="440" y="220" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="500" y="220" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="200" y="280" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="260" y="280" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="320" y="280" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="380" y="280" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="440" y="280" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="500" y="280" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="200" y="340" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="260" y="340" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="320" y="340" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="380" y="340" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="440" y="340" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<rect x="500" y="340" width="60" height="60" rx="0" fill="#eef3f8" stroke="#0a5f8a" stroke-width="2" />
+<g >
+<rect x="200" y="100" width="60" height="60" rx="0" fill="#d5f0e4" stroke="#1b7f5c" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.12;0.15;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="260" y="160" width="60" height="60" rx="0" fill="#d5f0e4" stroke="#1b7f5c" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.25;0.28;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="320" y="220" width="60" height="60" rx="0" fill="#d5f0e4" stroke="#1b7f5c" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.38;0.41;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="380" y="220" width="60" height="60" rx="0" fill="#d5f0e4" stroke="#1b7f5c" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.51;0.54;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="440" y="280" width="60" height="60" rx="0" fill="#d5f0e4" stroke="#1b7f5c" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.64;0.67;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="500" y="340" width="60" height="60" rx="0" fill="#d5f0e4" stroke="#1b7f5c" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.77;0.8;1" values="1;1;0;0;1;1"/>
+</g>
+<text x="290.0" y="90" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle"><tspan x="290.0" y="90">l</tspan><tspan x="350.0" y="90">a</tspan><tspan x="410.0" y="90">r</tspan><tspan x="470.0" y="90">v</tspan><tspan x="530.0" y="90">a</tspan></text>
+<text x="188" y="197.0" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="end"><tspan x="188" y="197.0">l</tspan><tspan x="188" y="257.0">a</tspan><tspan x="188" y="317.0">v</tspan><tspan x="188" y="377.0">a</tspan></text>
+<text x="380.0" y="50" font-size="18" font-weight="700" fill="#1c1c28" text-anchor="middle" >b = larva</text>
+<text x="140" y="256.0" font-size="18" font-weight="700" fill="#1c1c28" text-anchor="end" >a = lava</text>
+<text x="320" y="440" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >Follow the cheapest path to the corner.</text>
+</svg>

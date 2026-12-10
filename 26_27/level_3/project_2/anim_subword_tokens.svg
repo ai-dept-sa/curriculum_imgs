@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Subword tokens</title>
+<desc id="d">A word splits into three pieces. Each piece looks up its own row in the embedding table.</desc>
+<rect width="800" height="360" fill="#ffffff"/>
+<text x="40" y="190" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="start" >unhappiness</text>
+<text x="640" y="44" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" >Embedding table</text>
+<g >
+<rect x="250" y="86" width="130" height="44" rx="6" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="3" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.12;0.15;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<text x="315" y="116" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="middle" >un</text>
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.12;0.15;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<line x1="190" y1="178" x2="241.61982135249676" y2="115.70021560905562" stroke="#1c1c28" stroke-width="3" stroke-linecap="round"/><polygon points="248,108 245.5,118.9 237.8,112.5" fill="#1c1c28"/>
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.12;0.15;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="250" y="170" width="130" height="44" rx="6" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="3" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.12;0.15;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<text x="315" y="200" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="middle" >happi</text>
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.12;0.15;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<line x1="190" y1="178" x2="238.27917791426714" y2="189.65359466896103" stroke="#1c1c28" stroke-width="3" stroke-linecap="round"/><polygon points="248,192 237.1,194.5 239.5,184.8" fill="#1c1c28"/>
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.12;0.15;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="250" y="254" width="130" height="44" rx="6" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="3" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.12;0.15;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<text x="315" y="284" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="middle" >ness</text>
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.12;0.15;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<line x1="190" y1="178" x2="242.90679106083755" y2="267.39423317176" stroke="#1c1c28" stroke-width="3" stroke-linecap="round"/><polygon points="248,276 238.6,269.9 247.2,264.8" fill="#1c1c28"/>
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.12;0.15;1" values="1;1;0;0;1;1"/>
+</g>
+<rect x="540" y="64" width="200" height="38" rx="3" fill="#ffffff" stroke="#1c1c28" stroke-width="2" />
+<rect x="552" y="78" width="176" height="10" rx="2" fill="#e4e4ec" stroke="#55556a" stroke-width="1" />
+<rect x="540" y="110" width="200" height="38" rx="3" fill="#ffffff" stroke="#1c1c28" stroke-width="2" />
+<rect x="552" y="124" width="176" height="10" rx="2" fill="#e4e4ec" stroke="#55556a" stroke-width="1" />
+<rect x="540" y="156" width="200" height="38" rx="3" fill="#ffffff" stroke="#1c1c28" stroke-width="2" />
+<rect x="552" y="170" width="176" height="10" rx="2" fill="#e4e4ec" stroke="#55556a" stroke-width="1" />
+<rect x="540" y="202" width="200" height="38" rx="3" fill="#ffffff" stroke="#1c1c28" stroke-width="2" />
+<rect x="552" y="216" width="176" height="10" rx="2" fill="#e4e4ec" stroke="#55556a" stroke-width="1" />
+<rect x="540" y="248" width="200" height="38" rx="3" fill="#ffffff" stroke="#1c1c28" stroke-width="2" />
+<rect x="552" y="262" width="176" height="10" rx="2" fill="#e4e4ec" stroke="#55556a" stroke-width="1" />
+<rect x="540" y="294" width="200" height="38" rx="3" fill="#ffffff" stroke="#1c1c28" stroke-width="2" />
+<rect x="552" y="308" width="176" height="10" rx="2" fill="#e4e4ec" stroke="#55556a" stroke-width="1" />
+<g >
+<rect x="540" y="110" width="200" height="38" rx="3" fill="#ffe3c7" stroke="#a3470a" stroke-width="4" /><rect x="552" y="124" width="176" height="10" rx="2" fill="#a3470a" stroke="#a3470a" stroke-width="1" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.05;0.06;0.3;0.33;0.46;0.49;0.97;1" values="1;1;0;0;1;1;0;0;1"/>
+</g>
+<g >
+<line x1="382" y1="120" x2="528.0166005832439" y2="128.4240346490333" stroke="#a3470a" stroke-width="3" stroke-linecap="round"/><polygon points="538,129 527.7,133.4 528.3,123.4" fill="#a3470a"/>
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.3;0.33;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="540" y="202" width="200" height="38" rx="3" fill="#ffe3c7" stroke="#a3470a" stroke-width="4" /><rect x="552" y="216" width="176" height="10" rx="2" fill="#a3470a" stroke="#a3470a" stroke-width="1" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.05;0.06;0.48;0.51;0.64;0.67;0.97;1" values="1;1;0;0;1;1;0;0;1"/>
+</g>
+<g >
+<line x1="382" y1="204" x2="528.0588533891162" y2="219.91666992060883" stroke="#a3470a" stroke-width="3" stroke-linecap="round"/><polygon points="538,221 527.5,224.9 528.6,214.9" fill="#a3470a"/>
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.48;0.51;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="540" y="294" width="200" height="38" rx="3" fill="#ffe3c7" stroke="#a3470a" stroke-width="4" /><rect x="552" y="308" width="176" height="10" rx="2" fill="#a3470a" stroke="#a3470a" stroke-width="1" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.05;0.06;0.66;0.69;0.82;0.85;0.97;1" values="1;1;0;0;1;1;0;0;1"/>
+</g>
+<g >
+<line x1="382" y1="288" x2="528.1259889656485" y2="311.41762643680266" stroke="#a3470a" stroke-width="3" stroke-linecap="round"/><polygon points="538,313 527.3,316.4 528.9,306.5" fill="#a3470a"/>
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.66;0.69;1" values="1;1;0;0;1;1"/>
+</g>
+</svg>

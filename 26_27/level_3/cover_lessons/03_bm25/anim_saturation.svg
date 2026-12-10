@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 334" width="640" height="334" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">A raw count keeps rising, BM25 flattens</title>
+<desc id="d">Two bars grow as one word repeats 1 to 16 times. The raw count bar keeps rising. The BM25 bar flattens under the cap.</desc>
+<rect width="640" height="334" fill="#ffffff"/>
+<text x="320" y="34" font-size="18" font-weight="700" fill="#1c1c28" text-anchor="middle" >One word repeated 1 to 16 times</text>
+<line x1="110" y1="250" x2="530" y2="250" stroke="#1c1c28" stroke-width="3" stroke-linecap="round"/>
+<rect x="150" y="90.0" width="100" height="160.0" rx="4" fill="#ffe3c7" stroke="#a3470a" stroke-width="2"><animate attributeName="y" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.07;0.1;0.3;0.45;0.62;0.8;1" values="90;90;240;230;210;170;90;90"/><animate attributeName="height" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.07;0.1;0.3;0.45;0.62;0.8;1" values="160;160;10;20;40;80;160;160"/></rect>
+<rect x="390" y="112.85714285714286" width="100" height="137.14285714285714" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2"><animate attributeName="y" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.07;0.1;0.3;0.45;0.62;0.8;1" values="112.857;112.857;190;164.286;140.909;123.684;112.857;112.857"/><animate attributeName="height" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.07;0.1;0.3;0.45;0.62;0.8;1" values="137.143;137.143;60;85.7143;109.091;126.316;137.143;137.143"/></rect>
+<line x1="370" y1="100.0" x2="510" y2="100.0" stroke="#b3261e" stroke-width="3" stroke-linecap="round"/>
+<text x="370" y="92.0" font-size="14" font-weight="700" fill="#b3261e" text-anchor="start" >cap 2.5</text>
+<text x="200" y="278" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >raw count</text>
+<text x="440" y="278" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >BM25 score</text>
+<text x="320" y="314" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >The raw count keeps rising. The BM25 score flattens.</text>
+</svg>

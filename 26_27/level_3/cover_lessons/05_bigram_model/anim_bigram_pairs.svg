@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Counting the pairs of one sentence</title>
+<desc id="d">The sentence the comet is bright holds 3 pairs of neighbouring words. A green bar marks each pair in turn.</desc>
+<rect width="640" height="290" fill="#ffffff"/>
+<rect x="40" y="90" width="110" height="56" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" /><text x="95" y="127" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="middle" >the</text>
+<rect x="190" y="90" width="110" height="56" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" /><text x="245" y="127" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="middle" >comet</text>
+<rect x="340" y="90" width="110" height="56" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" /><text x="395" y="127" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="middle" >is</text>
+<rect x="490" y="90" width="110" height="56" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" /><text x="545" y="127" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="middle" >bright</text>
+<g >
+<rect x="95" y="180" width="140" height="22" rx="0" fill="#d5f0e4" stroke="#1b7f5c" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.15;0.18;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="245" y="180" width="140" height="22" rx="0" fill="#d5f0e4" stroke="#1b7f5c" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.35;0.38;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="395" y="180" width="140" height="22" rx="0" fill="#d5f0e4" stroke="#1b7f5c" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.55;0.58;1" values="1;1;0;0;1;1"/>
+</g>
+<text x="320" y="260" font-size="18" font-weight="700" fill="#1c1c28" text-anchor="middle" >Each hop adds 1 to a pair count.</text>
+</svg>

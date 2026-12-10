@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">TF-IDF weighting</title>
+<desc id="d">Bars start at raw counts. Common words shrink to a small weight. Rare words grow to a large weight.</desc>
+<rect width="800" height="360" fill="#ffffff"/>
+<text x="40" y="44" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="start" >Count versus TF-IDF</text>
+<text x="40" y="74" font-size="16" font-weight="600" fill="#1c1c28" text-anchor="start" >Dashed: count. Solid: weight.</text>
+<line x1="80" y1="290" x2="680" y2="290" stroke="#1c1c28" stroke-width="3" stroke-linecap="round"/>
+<rect x="110" y="110" width="50" height="180" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="110" y="260" width="50" height="30" rx="2" fill="#0a5f8a" stroke="#1c1c28" stroke-width="2"><animate attributeName="y" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.2;0.5;1" values="260;260;110;110;260;260"/><animate attributeName="height" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.2;0.5;1" values="30;30;180;180;30;30"/></rect>
+<rect x="180" y="130" width="50" height="160" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="180" y="266" width="50" height="24" rx="2" fill="#0a5f8a" stroke="#1c1c28" stroke-width="2"><animate attributeName="y" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.2;0.5;1" values="266;266;130;130;266;266"/><animate attributeName="height" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.2;0.5;1" values="24;24;160;160;24;24"/></rect>
+<rect x="250" y="150" width="50" height="140" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="250" y="272" width="50" height="18" rx="2" fill="#0a5f8a" stroke="#1c1c28" stroke-width="2"><animate attributeName="y" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.2;0.5;1" values="272;272;150;150;272;272"/><animate attributeName="height" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.2;0.5;1" values="18;18;140;140;18;18"/></rect>
+<rect x="470" y="260" width="50" height="30" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="470" y="140" width="50" height="150" rx="2" fill="#a3470a" stroke="#1c1c28" stroke-width="2"><animate attributeName="y" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.2;0.5;1" values="140;140;260;260;140;140"/><animate attributeName="height" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.2;0.5;1" values="150;150;30;30;150;150"/></rect>
+<rect x="540" y="250" width="50" height="40" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="540" y="120" width="50" height="170" rx="2" fill="#a3470a" stroke="#1c1c28" stroke-width="2"><animate attributeName="y" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.2;0.5;1" values="120;120;250;250;120;120"/><animate attributeName="height" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.2;0.5;1" values="170;170;40;40;170;170"/></rect>
+<rect x="610" y="266" width="50" height="24" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="610" y="160" width="50" height="130" rx="2" fill="#a3470a" stroke="#1c1c28" stroke-width="2"><animate attributeName="y" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.2;0.5;1" values="160;160;266;266;160;160"/><animate attributeName="height" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.2;0.5;1" values="130;130;24;24;130;130"/></rect>
+<text x="205" y="326" font-size="20" font-weight="700" fill="#0a5f8a" text-anchor="middle" >Common words shrink</text>
+<text x="565" y="326" font-size="20" font-weight="700" fill="#a3470a" text-anchor="middle" >Rare words grow</text>
+</svg>

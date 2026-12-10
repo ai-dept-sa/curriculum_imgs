@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Neural search</title>
+<desc id="d">A query point sends out a ring. The nearest points by meaning light up. Points on other topics stay grey.</desc>
+<rect width="800" height="360" fill="#ffffff"/>
+<text x="400" y="40" font-size="22" font-weight="700" fill="#a3470a" text-anchor="middle" >Query</text>
+<text x="640" y="330" font-size="18" font-weight="700" fill="#55556a" text-anchor="middle" >Far away: another topic</text>
+<text x="180" y="330" font-size="18" font-weight="700" fill="#a3470a" text-anchor="middle" >Nearest by meaning</text>
+<circle cx="110.0" cy="90.0" r="10" fill="#e4e4ec" stroke="#55556a" stroke-width="2"/>
+<circle cx="160.0" cy="150.0" r="10" fill="#e4e4ec" stroke="#55556a" stroke-width="2"/>
+<circle cx="90.0" cy="220.0" r="10" fill="#e4e4ec" stroke="#55556a" stroke-width="2"/>
+<circle cx="140.0" cy="270.0" r="10" fill="#e4e4ec" stroke="#55556a" stroke-width="2"/>
+<circle cx="230.0" cy="70.0" r="10" fill="#e4e4ec" stroke="#55556a" stroke-width="2"/>
+<circle cx="650.0" cy="100.0" r="10" fill="#e4e4ec" stroke="#55556a" stroke-width="2"/>
+<circle cx="700.0" cy="170.0" r="10" fill="#e4e4ec" stroke="#55556a" stroke-width="2"/>
+<circle cx="640.0" cy="240.0" r="10" fill="#e4e4ec" stroke="#55556a" stroke-width="2"/>
+<circle cx="720.0" cy="280.0" r="10" fill="#e4e4ec" stroke="#55556a" stroke-width="2"/>
+<circle cx="590.0" cy="160.0" r="10" fill="#e4e4ec" stroke="#55556a" stroke-width="2"/>
+<circle cx="400" cy="180" r="100" fill="none" stroke="#a3470a" stroke-width="3" stroke-dasharray="8 5"><animate attributeName="r" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.1;0.11;0.5;0.9;1" values="100;100;4;100;100;100"/></circle>
+<circle cx="330.0" cy="150.0" r="11" fill="#a3470a" stroke="#1c1c28" stroke-width="2"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.1;0.11;0.45;0.5;1" values="#a3470a;#a3470a;#cfe6f3;#cfe6f3;#a3470a;#a3470a"/></circle>
+<circle cx="440.0" cy="120.0" r="11" fill="#a3470a" stroke="#1c1c28" stroke-width="2"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.1;0.11;0.45;0.5;1" values="#a3470a;#a3470a;#cfe6f3;#cfe6f3;#a3470a;#a3470a"/></circle>
+<circle cx="380.0" cy="240.0" r="11" fill="#a3470a" stroke="#1c1c28" stroke-width="2"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.1;0.11;0.45;0.5;1" values="#a3470a;#a3470a;#cfe6f3;#cfe6f3;#a3470a;#a3470a"/></circle>
+<circle cx="470.0" cy="220.0" r="11" fill="#a3470a" stroke="#1c1c28" stroke-width="2"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.1;0.11;0.45;0.5;1" values="#a3470a;#a3470a;#cfe6f3;#cfe6f3;#a3470a;#a3470a"/></circle>
+<polygon points="400,158 409,173 422,180 409,187 400,202 391,187 378,180 391,173" fill="#1c1c28" stroke="#a3470a" stroke-width="3"/>
+</svg>

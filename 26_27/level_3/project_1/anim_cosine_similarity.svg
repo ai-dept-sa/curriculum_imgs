@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Cosine similarity</title>
+<desc id="d">Two arrows of different lengths both scale to length 1. The angle between them is 45 degrees, so the cosine score is 0.71.</desc>
+<rect width="800" height="340" fill="#ffffff"/>
+<text x="40" y="44" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="start" >Scale to length 1</text>
+<path d="M 310 300 A 170 170 0 0 0 140 130" fill="none" stroke="#55556a" stroke-width="2" stroke-dasharray="8 6"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.25;0.28;1" values="1;1;0;0;1;1"/></path>
+<text x="290" y="170" font-size="16" font-weight="700" fill="#55556a" text-anchor="start" >Length 1<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.25;0.28;1" values="1;1;0;0;1;1"/></text>
+<g transform="translate(140 300) rotate(-20)">
+<line x1="0" y1="0" x2="170" y2="0" stroke="#0a5f8a" stroke-width="6" stroke-linecap="round"><animate attributeName="x2" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.55;1" values="170;170;230;230;170;170"/></line>
+<g transform="translate(170 0)">
+<polygon points="0,0 -22,-10 -22,10" fill="#0a5f8a"/>
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.55;1" values="170 0;170 0;230 0;230 0;170 0;170 0"/>
+</g>
+</g>
+<g transform="translate(140 300) rotate(-65)">
+<line x1="0" y1="0" x2="170" y2="0" stroke="#a3470a" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 8"><animate attributeName="x2" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.55;1" values="170;170;100;100;170;170"/></line>
+<g transform="translate(170 0)">
+<polygon points="0,0 -22,-10 -22,10" fill="#a3470a"/>
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.55;1" values="170 0;170 0;100 0;100 0;170 0;170 0"/>
+</g>
+</g>
+<circle cx="140" cy="300" r="6" fill="#1c1c28"/>
+<path d="M 205.8 276.1 A 70 70 0 0 0 169.6 236.6" fill="none" stroke="#1b7f5c" stroke-width="5"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.58;0.61;1" values="1;1;0;0;1;1"/></path>
+<text x="440" y="170" font-size="18" font-weight="700" fill="#1b7f5c" text-anchor="start" >Angle: 45 degrees<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.58;0.61;1" values="1;1;0;0;1;1"/></text>
+<text x="440" y="210" font-size="18" font-weight="700" fill="#1c1c28" text-anchor="start" >Score: 0.71<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.62;0.65;1" values="1;1;0;0;1;1"/></text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The 4 outcomes of an answer bot</title>
+<desc id="d">A bot that should answer can answer (TP) or refuse (FN). A bot that should refuse can answer (FP) or refuse (TN).</desc>
+<rect width="640" height="320" fill="#ffffff"/>
+<text x="295" y="38" font-size="18" font-weight="700" fill="#1c1c28" text-anchor="middle" >The bot answers</text>
+<text x="525" y="38" font-size="18" font-weight="700" fill="#1c1c28" text-anchor="middle" >The bot refuses</text>
+<text x="105" y="112" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >should answer</text>
+<text x="105" y="212" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >should refuse</text>
+<rect x="190" y="60" width="210" height="90" rx="4" fill="#d5f0e4" stroke="#1b7f5c" stroke-width="2" />
+<text x="295" y="100" font-size="26" font-weight="700" fill="#1c1c28" text-anchor="middle" >TP</text>
+<text x="295" y="130" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >right answer</text>
+<rect x="420" y="60" width="210" height="90" rx="4" fill="#fbdcd9" stroke="#b3261e" stroke-width="2" />
+<text x="525" y="100" font-size="26" font-weight="700" fill="#1c1c28" text-anchor="middle" >FN</text>
+<text x="525" y="130" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >a missed answer</text>
+<rect x="190" y="160" width="210" height="90" rx="4" fill="#fbdcd9" stroke="#b3261e" stroke-width="2" />
+<text x="295" y="200" font-size="26" font-weight="700" fill="#1c1c28" text-anchor="middle" >FP</text>
+<text x="295" y="230" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >a wrong answer</text>
+<rect x="420" y="160" width="210" height="90" rx="4" fill="#d5f0e4" stroke="#1b7f5c" stroke-width="2" />
+<text x="525" y="200" font-size="26" font-weight="700" fill="#1c1c28" text-anchor="middle" >TN</text>
+<text x="525" y="230" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >a right refusal</text>
+<text x="320" y="290" font-size="18" font-weight="700" fill="#1c1c28" text-anchor="middle" >The bot answers when score &gt;= cutoff</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">The word the and what follows it</title>
+<desc id="d">In 3 sentences, the word the is followed by comet twice and by moon once. The chances are 2 of 3 and 1 of 3.</desc>
+<rect width="640" height="310" fill="#ffffff"/>
+<rect x="30" y="110" width="140" height="60" rx="4" fill="#ffe3c7" stroke="#a3470a" stroke-width="2" />
+<text x="100" y="149" font-size="24" font-weight="700" fill="#1c1c28" text-anchor="middle" >the</text>
+<line x1="175" y1="130" x2="423.30730565166454" y2="72.6983140803851" stroke="#1c1c28" stroke-width="3" stroke-linecap="round"/><polygon points="435,70 424.7,78.5 422.0,66.9" fill="#1c1c28"/>
+<line x1="175" y1="150" x2="423.30730565166454" y2="207.3016859196149" stroke="#1c1c28" stroke-width="3" stroke-linecap="round"/><polygon points="435,210 422.0,213.1 424.7,201.5" fill="#1c1c28"/>
+<text x="305" y="72" font-size="18" font-weight="700" fill="#1c1c28" text-anchor="middle" >2 of 3</text>
+<text x="305" y="224" font-size="18" font-weight="700" fill="#1c1c28" text-anchor="middle" >1 of 3</text>
+<rect x="440" y="40" width="170" height="60" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<text x="525" y="79" font-size="24" font-weight="700" fill="#1c1c28" text-anchor="middle" >comet</text>
+<rect x="440" y="180" width="170" height="60" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<text x="525" y="219" font-size="24" font-weight="700" fill="#1c1c28" text-anchor="middle" >moon</text>
+<text x="320" y="280" font-size="18" font-weight="700" fill="#1c1c28" text-anchor="middle" >P(next word | the) = pair count / count of &quot;the&quot;</text>
+</svg>

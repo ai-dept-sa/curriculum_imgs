@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">App wiring</title>
+<desc id="d">Three sidebar controls connect to three functions in src. A packet travels along each wire in turn.</desc>
+<rect width="800" height="360" fill="#ffffff"/>
+<text x="130" y="44" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="middle" >Sidebar</text>
+<text x="640" y="44" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="middle" >src/ functions</text>
+<rect x="40" y="64" width="180" height="250" rx="8" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="3" />
+<line x1="64" y1="124" x2="196" y2="124" stroke="#0a5f8a" stroke-width="6" stroke-linecap="round"/><circle cx="130.0" cy="124.0" r="10" fill="#a3470a" stroke="#1c1c28" stroke-width="2"/>
+<rect x="64" y="190" width="132" height="30" rx="6" fill="#ffffff" stroke="#0a5f8a" stroke-width="3" /><polygon points="172,200 184,200 178,210" fill="#0a5f8a"/>
+<rect x="64" y="262" width="60" height="28" rx="14" fill="#1b7f5c" stroke="#1b7f5c" stroke-width="2" /><circle cx="108.0" cy="276.0" r="10" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<rect x="480" y="86" width="260" height="52" rx="8" fill="#ffffff" stroke="#1c1c28" stroke-width="3" />
+<text x="610" y="118" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" font-family="monospace">retrieve()</text>
+<line x1="224" y1="124" x2="476" y2="112" stroke="#e4e4ec" stroke-width="5" stroke-linecap="round"/>
+<g >
+<circle cx="224.0" cy="124.0" r="9" fill="#a3470a" stroke="#1c1c28" stroke-width="2"/>
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.1;0.28;0.3;1" values="0 0;0 0;252 -12;0 0;0 0"/>
+</g>
+<rect x="480" y="166" width="260" height="52" rx="8" fill="#ffffff" stroke="#1c1c28" stroke-width="3" />
+<text x="610" y="198" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" font-family="monospace">retrieve_hybrid()</text>
+<line x1="224" y1="204" x2="476" y2="192" stroke="#e4e4ec" stroke-width="5" stroke-linecap="round"/>
+<g >
+<circle cx="224.0" cy="204.0" r="9" fill="#a3470a" stroke="#1c1c28" stroke-width="2"/>
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.35;0.53;0.55;1" values="0 0;0 0;252 -12;0 0;0 0"/>
+</g>
+<rect x="480" y="246" width="260" height="52" rx="8" fill="#ffffff" stroke="#1c1c28" stroke-width="3" />
+<text x="610" y="278" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" font-family="monospace">answer_question()</text>
+<line x1="224" y1="284" x2="476" y2="272" stroke="#e4e4ec" stroke-width="5" stroke-linecap="round"/>
+<g >
+<circle cx="224.0" cy="284.0" r="9" fill="#a3470a" stroke="#1c1c28" stroke-width="2"/>
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6;0.78;0.8;1" values="0 0;0 0;252 -12;0 0;0 0"/>
+</g>
+</svg>

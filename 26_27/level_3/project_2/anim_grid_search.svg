@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Grid search</title>
+<desc id="d">A grid of settings fills with scores one cell at a time. The best cell lights up.</desc>
+<rect width="800" height="360" fill="#ffffff"/>
+<text x="400" y="340" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" >Chunk size</text>
+<text x="70" y="190" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" >Top k</text>
+<text x="660" y="190" font-size="22" font-weight="700" fill="#a3470a" text-anchor="middle" >Best</text>
+<g >
+<rect x="160" y="50" width="92" height="56" rx="4" fill="#b6cfdc" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.1;0.13;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="260" y="50" width="92" height="56" rx="4" fill="#98bcce" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.115;0.145;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="360" y="50" width="92" height="56" rx="4" fill="#84afc4" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.15;0.18;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="460" y="50" width="92" height="56" rx="4" fill="#9dbfd0" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.185;0.215;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="160" y="114" width="92" height="56" rx="4" fill="#91b7ca" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.22;0.25;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="260" y="114" width="92" height="56" rx="4" fill="#6c9fb9" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.255;0.285;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="360" y="114" width="92" height="56" rx="4" fill="#4f8cab" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.29;0.32;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="460" y="114" width="92" height="56" rx="4" fill="#78a7bf" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.325;0.355;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="160" y="178" width="92" height="56" rx="4" fill="#80acc2" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.36;0.39;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="260" y="178" width="92" height="56" rx="4" fill="#2f779c" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.395;0.425;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="360" y="178" width="92" height="56" rx="4" fill="#5d95b2" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.43;0.46;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="460" y="178" width="92" height="56" rx="4" fill="#84afc4" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.465;0.495;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="160" y="242" width="92" height="56" rx="4" fill="#a9c7d6" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.5;0.53;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="260" y="242" width="92" height="56" rx="4" fill="#71a2bb" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.535;0.565;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="360" y="242" width="92" height="56" rx="4" fill="#89b2c7" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.57;0.6;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="460" y="242" width="92" height="56" rx="4" fill="#b6cfdc" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.605;0.635;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="256" y="174" width="100" height="64" rx="6" fill="none" stroke="#a3470a" stroke-width="7" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.05;0.06;0.7;0.73;0.95;0.97;0.97;1" values="1;1;0;0;1;1;0;0;1"/>
+</g>
+<g >
+<line x1="600" y1="190" x2="371.9734218942793" y2="205.2017718737147" stroke="#a3470a" stroke-width="4" stroke-linecap="round"/><polygon points="360,206 371.6,199.2 372.4,211.2" fill="#a3470a"/>
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.05;0.06;0.7;0.73;0.95;0.97;0.97;1" values="1;1;0;0;1;1;0;0;1"/>
+</g>
+</svg>

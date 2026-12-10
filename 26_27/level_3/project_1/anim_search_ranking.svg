@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Search ranking</title>
+<desc id="d">The query cat scores every chunk and the best chunks move to the top. The query feline, a synonym, shares no word with the chunks, so every score is 0.0.</desc>
+<rect width="800" height="360" fill="#ffffff"/>
+<text x="40" y="44" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="start" >Query: cat</text>
+<text x="440" y="44" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="start" >Query: feline</text>
+<g >
+<rect x="170" y="218" width="51.0" height="30" rx="2" fill="#1b7f5c" stroke="#1c1c28" stroke-width="2"><animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.14;0.21;1" values="51;51;0;0;51;51"/></rect><rect x="170" y="218" width="170" height="30" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" /><rect x="40" y="218" width="110" height="30" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" /><rect x="50" y="229" width="30" height="8" rx="2" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="1" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.56;0.76;1" values="0 0;0 0;0 -138;0 -138;0 0;0 0"/>
+</g>
+<g >
+<rect x="170" y="80" width="153.0" height="30" rx="2" fill="#1b7f5c" stroke="#1c1c28" stroke-width="2"><animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.21;0.28;1" values="153;153;0;0;153;153"/></rect><rect x="170" y="80" width="170" height="30" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" /><rect x="40" y="80" width="110" height="30" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" /><rect x="50" y="91" width="44" height="8" rx="2" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="1" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.56;0.76;1" values="0 0;0 0;0 46;0 46;0 0;0 0"/>
+</g>
+<g >
+<rect x="170" y="264" width="17.0" height="30" rx="2" fill="#1b7f5c" stroke="#1c1c28" stroke-width="2"><animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.28;0.35;1" values="17;17;0;0;17;17"/></rect><rect x="170" y="264" width="170" height="30" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" /><rect x="40" y="264" width="110" height="30" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" /><rect x="50" y="275" width="58" height="8" rx="2" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="1" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.56;0.76;1" values="0 0;0 0;0 -92;0 -92;0 0;0 0"/>
+</g>
+<g >
+<rect x="170" y="126" width="118.99999999999999" height="30" rx="2" fill="#1b7f5c" stroke="#1c1c28" stroke-width="2"><animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.35;0.42;1" values="119;119;0;0;119;119"/></rect><rect x="170" y="126" width="170" height="30" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" /><rect x="40" y="126" width="110" height="30" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" /><rect x="50" y="137" width="72" height="8" rx="2" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="1" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.56;0.76;1" values="0 0;0 0;0 92;0 92;0 0;0 0"/>
+</g>
+<g >
+<rect x="170" y="172" width="85.0" height="30" rx="2" fill="#1b7f5c" stroke="#1c1c28" stroke-width="2"><animate attributeName="width" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.42;0.49;1" values="85;85;0;0;85;85"/></rect><rect x="170" y="172" width="170" height="30" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" /><rect x="40" y="172" width="110" height="30" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" /><rect x="50" y="183" width="86" height="8" rx="2" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="1" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.56;0.76;1" values="0 0;0 0;0 92;0 92;0 0;0 0"/>
+</g>
+<rect x="570" y="80" width="170" height="30" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" /><rect x="440" y="80" width="110" height="30" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" /><rect x="450" y="91" width="30" height="8" rx="2" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="1" />
+<rect x="570" y="126" width="170" height="30" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" /><rect x="440" y="126" width="110" height="30" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" /><rect x="450" y="137" width="44" height="8" rx="2" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="1" />
+<rect x="570" y="172" width="170" height="30" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" /><rect x="440" y="172" width="110" height="30" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" /><rect x="450" y="183" width="58" height="8" rx="2" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="1" />
+<rect x="570" y="218" width="170" height="30" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" /><rect x="440" y="218" width="110" height="30" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" /><rect x="450" y="229" width="72" height="8" rx="2" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="1" />
+<rect x="570" y="264" width="170" height="30" rx="2" fill="none" stroke="#1c1c28" stroke-width="2" /><rect x="440" y="264" width="110" height="30" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" /><rect x="450" y="275" width="86" height="8" rx="2" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="1" />
+<g >
+<rect x="434" y="74" width="312" height="42" rx="6" fill="none" stroke="#a3470a" stroke-width="4" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.14;0.5;0.54;0.56;1" values="0 0;0 0;0 184;0 184;0 0;0 0"/><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.1;0.14;0.5;0.54;1" values="0;0;1;1;0;0"/>
+</g>
+<text x="40" y="330" font-size="18" font-weight="700" fill="#1b7f5c" text-anchor="start" >Results reorder by score</text>
+<text x="440" y="330" font-size="18" font-weight="700" fill="#b3261e" text-anchor="start" >Synonym: all scores 0.0</text>
+</svg>

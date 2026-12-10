@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" width="800" height="390" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Sliding window</title>
+<desc id="d">A window of 5 tokens slides along the text in steps of 3. Each new chunk repeats 2 tokens from the last chunk.</desc>
+<rect width="800" height="390" fill="#ffffff"/>
+<text x="74" y="64" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="start" >Text as tokens</text>
+<rect x="80" y="100" width="48" height="40" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<rect x="136" y="100" width="48" height="40" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<rect x="192" y="100" width="48" height="40" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<rect x="248" y="100" width="48" height="40" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<rect x="304" y="100" width="48" height="40" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<rect x="360" y="100" width="48" height="40" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<rect x="416" y="100" width="48" height="40" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<rect x="472" y="100" width="48" height="40" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<rect x="528" y="100" width="48" height="40" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<rect x="584" y="100" width="48" height="40" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<rect x="640" y="100" width="48" height="40" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<g >
+<rect x="80" y="186" width="48" height="32" rx="4" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="3" /><rect x="136" y="186" width="48" height="32" rx="4" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="3" /><rect x="192" y="186" width="48" height="32" rx="4" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="3" /><rect x="248" y="186" width="48" height="32" rx="4" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="3" /><rect x="304" y="186" width="48" height="32" rx="4" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="3" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.04;0.07;0.12;0.15;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="248" y="230" width="48" height="32" rx="4" fill="#ffe3c7" stroke="#a3470a" stroke-width="3" stroke-dasharray="6 3"/><rect x="304" y="230" width="48" height="32" rx="4" fill="#ffe3c7" stroke="#a3470a" stroke-width="3" stroke-dasharray="6 3"/><rect x="360" y="230" width="48" height="32" rx="4" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="3" /><rect x="416" y="230" width="48" height="32" rx="4" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="3" /><rect x="472" y="230" width="48" height="32" rx="4" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="3" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.04;0.07;0.4;0.43;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="416" y="274" width="48" height="32" rx="4" fill="#ffe3c7" stroke="#a3470a" stroke-width="3" stroke-dasharray="6 3"/><rect x="472" y="274" width="48" height="32" rx="4" fill="#ffe3c7" stroke="#a3470a" stroke-width="3" stroke-dasharray="6 3"/><rect x="528" y="274" width="48" height="32" rx="4" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="3" /><rect x="584" y="274" width="48" height="32" rx="4" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="3" /><rect x="640" y="274" width="48" height="32" rx="4" fill="#0a5f8a" stroke="#0a5f8a" stroke-width="3" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.04;0.07;0.68;0.71;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="74" y="90" width="284" height="60" rx="6" fill="none" stroke="#a3470a" stroke-width="4" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.28;0.36;0.56;0.64;0.84;0.92;1" values="0 0;0 0;168 0;168 0;336 0;336 0;0 0;0 0"/>
+</g>
+<text x="60" y="340" font-size="18" font-weight="700" fill="#1c1c28" text-anchor="start" >5 tokens, step 3</text>
+<text x="60" y="366" font-size="18" font-weight="700" fill="#a3470a" text-anchor="start" >Dashed: overlap</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 346" width="640" height="346" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">An inverted index</title>
+<desc id="d">Each word points to the sorted list of pages that hold it: moon, club, lava and reef.</desc>
+<rect width="640" height="346" fill="#ffffff"/>
+<text x="100" y="34" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >word</text>
+<text x="436" y="34" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >pages that hold it</text>
+<rect x="30" y="50" width="140" height="46" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<text x="100" y="81" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" >moon</text>
+<line x1="176" y1="73" x2="238.0" y2="73.0" stroke="#1c1c28" stroke-width="3" stroke-linecap="round"/><polygon points="250,73 238.0,79.0 238.0,67.0" fill="#1c1c28"/>
+<rect x="256" y="50" width="360" height="46" rx="4" fill="#ffe3c7" stroke="#a3470a" stroke-width="2" />
+<text x="436" y="81" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" >3, 4, 13, 16, 24</text>
+<rect x="30" y="112" width="140" height="46" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<text x="100" y="143" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" >club</text>
+<line x1="176" y1="135" x2="238.0" y2="135.0" stroke="#1c1c28" stroke-width="3" stroke-linecap="round"/><polygon points="250,135 238.0,141.0 238.0,129.0" fill="#1c1c28"/>
+<rect x="256" y="112" width="360" height="46" rx="4" fill="#ffe3c7" stroke="#a3470a" stroke-width="2" />
+<text x="436" y="143" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" >4, 8, 16, 19, 23, 27</text>
+<rect x="30" y="174" width="140" height="46" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<text x="100" y="205" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" >lava</text>
+<line x1="176" y1="197" x2="238.0" y2="197.0" stroke="#1c1c28" stroke-width="3" stroke-linecap="round"/><polygon points="250,197 238.0,203.0 238.0,191.0" fill="#1c1c28"/>
+<rect x="256" y="174" width="360" height="46" rx="4" fill="#ffe3c7" stroke="#a3470a" stroke-width="2" />
+<text x="436" y="205" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" >1, 5, 17, 23</text>
+<rect x="30" y="236" width="140" height="46" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<text x="100" y="267" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" >reef</text>
+<line x1="176" y1="259" x2="238.0" y2="259.0" stroke="#1c1c28" stroke-width="3" stroke-linecap="round"/><polygon points="250,259 238.0,265.0 238.0,253.0" fill="#1c1c28"/>
+<rect x="256" y="236" width="360" height="46" rx="4" fill="#ffe3c7" stroke="#a3470a" stroke-width="2" />
+<text x="436" y="267" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" >6, 12, 18</text>
+<text x="320" y="322" font-size="18" font-weight="700" fill="#1c1c28" text-anchor="middle" >One lookup gives the pages. No page is read.</text>
+</svg>

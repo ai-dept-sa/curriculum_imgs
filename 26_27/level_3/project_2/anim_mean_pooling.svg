@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Mean pooling</title>
+<desc id="d">Four token vectors slide together and average into one sentence vector. Each row becomes the mean of its row.</desc>
+<rect width="800" height="360" fill="#ffffff"/>
+<text x="160" y="44" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="middle" >Token vectors</text>
+<text x="640" y="44" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="middle" >Sentence vector</text>
+<text x="400" y="336" font-size="20" font-weight="700" fill="#a3470a" text-anchor="middle" >Average each row</text>
+<g >
+<rect x="40" y="80" width="56" height="56" rx="4" fill="#226f96" stroke="#1c1c28" stroke-width="2" /><rect x="40" y="142" width="56" height="56" rx="4" fill="#cedfe8" stroke="#1c1c28" stroke-width="2" /><rect x="40" y="204" width="56" height="56" rx="4" fill="#84afc4" stroke="#1c1c28" stroke-width="2" /><rect x="110" y="80" width="56" height="56" rx="4" fill="#548fad" stroke="#1c1c28" stroke-width="2" /><rect x="110" y="142" width="56" height="56" rx="4" fill="#3b7fa1" stroke="#1c1c28" stroke-width="2" /><rect x="110" y="204" width="56" height="56" rx="4" fill="#b6cfdc" stroke="#1c1c28" stroke-width="2" /><rect x="180" y="80" width="56" height="56" rx="4" fill="#6c9fb9" stroke="#1c1c28" stroke-width="2" /><rect x="180" y="142" width="56" height="56" rx="4" fill="#9dbfd0" stroke="#1c1c28" stroke-width="2" /><rect x="180" y="204" width="56" height="56" rx="4" fill="#e6eff3" stroke="#1c1c28" stroke-width="2" /><rect x="250" y="80" width="56" height="56" rx="4" fill="#3b7fa1" stroke="#1c1c28" stroke-width="2" /><rect x="250" y="142" width="56" height="56" rx="4" fill="#6c9fb9" stroke="#1c1c28" stroke-width="2" /><rect x="250" y="204" width="56" height="56" rx="4" fill="#cedfe8" stroke="#1c1c28" stroke-width="2" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.1;0.5;0.9;0.95;1" values="0 0;0 0;400 0;400 0;0 0;0 0"/><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.1;0.45;0.9;0.95;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<line x1="340" y1="184" x2="466.0" y2="184.0" stroke="#1c1c28" stroke-width="4" stroke-linecap="round"/><polygon points="480,184 466.0,191.0 466.0,177.0" fill="#1c1c28"/>
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.05;0.08;0.45;0.48;1" values="1;1;0;0;1;1"/>
+</g>
+<g >
+<rect x="612" y="80" width="56" height="56" rx="4" fill="#4787a7" stroke="#1c1c28" stroke-width="2" /><rect x="612" y="142" width="56" height="56" rx="4" fill="#84afc4" stroke="#1c1c28" stroke-width="2" /><rect x="612" y="204" width="56" height="56" rx="4" fill="#bcd3df" stroke="#1c1c28" stroke-width="2" />
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.45;0.48;1" values="1;1;0;0;1;1"/>
+</g>
+</svg>

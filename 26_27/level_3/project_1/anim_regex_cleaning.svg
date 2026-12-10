@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Regex cleaning</title>
+<desc id="d">A pattern scans a line of text from left to right. The exclamation marks and hash signs are highlighted, then removed.</desc>
+<rect width="800" height="360" fill="#ffffff"/>
+<text x="400" y="44" font-size="24" font-weight="700" fill="#1c1c28" text-anchor="middle" >Pattern: [!#]+</text>
+<rect x="332.79999999999995" y="152" width="33.6" height="8" rx="3" fill="#a3470a" stroke="#a3470a" stroke-width="1"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.233333;0.263333;1" values="1;1;0;0;1;1"/></rect>
+<rect x="467.2" y="152" width="33.6" height="8" rx="3" fill="#a3470a" stroke="#a3470a" stroke-width="1"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.446667;0.476667;1" values="1;1;0;0;1;1"/></rect>
+<text x="248.79999999999998" y="140" font-size="28" font-weight="700" fill="#1c1c28" text-anchor="start" font-family="monospace" textLength="302.4" lengthAdjust="spacing">Hello!! world## ok</text>
+<rect x="328.79999999999995" y="104" width="41.6" height="60" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.66;0.72;0.92;0.97;1" values="0;0;1;1;0;0"/></rect>
+<rect x="463.2" y="104" width="41.6" height="60" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.66;0.72;0.92;0.97;1" values="0;0;1;1;0;0"/></rect>
+<g >
+<polygon points="248.8,166 239.8,182 257.8,182" fill="#a3470a"/>
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.1;0.58;0.7;0.72;1" values="0 0;0 0;302.4 0;302.4 0;0 0;0 0"/><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6;0.64;0.96;1" values="1;1;0;0;1"/>
+</g>
+<line x1="400" y1="196" x2="400.0" y2="214.0" stroke="#1c1c28" stroke-width="4" stroke-linecap="round"/><polygon points="400,228 393.0,214.0 407.0,214.0" fill="#1c1c28"/>
+<text x="282.4" y="262" font-size="28" font-weight="700" fill="#1b7f5c" text-anchor="start" font-family="monospace" textLength="235.2" lengthAdjust="spacing">Hello world ok<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.09;0.72;0.75;1" values="1;1;0;0;1;1"/></text>
+<text x="400" y="330" font-size="20" font-weight="700" fill="#1c1c28" text-anchor="middle" >Highlight, then remove</text>
+</svg>

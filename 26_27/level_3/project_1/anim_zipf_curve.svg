@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Zipf curve</title>
+<desc id="d">Word counts sort into a falling curve. A few stopwords have very high counts and drop off the top. Most words are rare.</desc>
+<rect width="800" height="360" fill="#ffffff"/>
+<text x="40" y="44" font-size="22" font-weight="700" fill="#1c1c28" text-anchor="start" >Sorted word counts</text>
+<line x1="90" y1="300" x2="730" y2="300" stroke="#1c1c28" stroke-width="3" stroke-linecap="round"/>
+<g >
+<g >
+<rect x="100" y="100" width="38" height="200" rx="2" fill="#a3470a" stroke="#1c1c28" stroke-width="2" stroke-dasharray="6 3"/>
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6;0.75;0.9;0.95;1" values="0 0;0 0;0 -30;0 -30;0 0;0 0"/><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6;0.75;0.9;0.95;1" values="1;1;0;0;1;1"/>
+</g>
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.5;1" values="0 0;0 0;364 0;364 0;0 0;0 0"/>
+</g>
+<g >
+<g >
+<rect x="152" y="196" width="38" height="104" rx="2" fill="#a3470a" stroke="#1c1c28" stroke-width="2" stroke-dasharray="6 3"/>
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6;0.75;0.9;0.95;1" values="0 0;0 0;0 -30;0 -30;0 0;0 0"/><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6;0.75;0.9;0.95;1" values="1;1;0;0;1;1"/>
+</g>
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.5;1" values="0 0;0 0;52 0;52 0;0 0;0 0"/>
+</g>
+<g >
+<g >
+<rect x="204" y="230" width="38" height="70" rx="2" fill="#a3470a" stroke="#1c1c28" stroke-width="2" stroke-dasharray="6 3"/>
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6;0.75;0.9;0.95;1" values="0 0;0 0;0 -30;0 -30;0 0;0 0"/><animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.6;0.75;0.9;0.95;1" values="1;1;0;0;1;1"/>
+</g>
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.5;1" values="0 0;0 0;416 0;416 0;0 0;0 0"/>
+</g>
+<g >
+<rect x="256" y="248" width="38" height="52" rx="2" fill="#0a5f8a" stroke="#1c1c28" stroke-width="2" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.5;1" values="0 0;0 0;52 0;52 0;0 0;0 0"/>
+</g>
+<g >
+<rect x="308" y="258" width="38" height="42" rx="2" fill="#0a5f8a" stroke="#1c1c28" stroke-width="2" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.5;1" values="0 0;0 0;-208 0;-208 0;0 0;0 0"/>
+</g>
+<g >
+<rect x="360" y="266" width="38" height="34" rx="2" fill="#0a5f8a" stroke="#1c1c28" stroke-width="2" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.5;1" values="0 0;0 0;208 0;208 0;0 0;0 0"/>
+</g>
+<g >
+<rect x="412" y="272" width="38" height="28" rx="2" fill="#0a5f8a" stroke="#1c1c28" stroke-width="2" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.5;1" values="0 0;0 0;-260 0;-260 0;0 0;0 0"/>
+</g>
+<g >
+<rect x="464" y="276" width="38" height="24" rx="2" fill="#0a5f8a" stroke="#1c1c28" stroke-width="2" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.5;1" values="0 0;0 0;208 0;208 0;0 0;0 0"/>
+</g>
+<g >
+<rect x="516" y="280" width="38" height="20" rx="2" fill="#0a5f8a" stroke="#1c1c28" stroke-width="2" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.5;1" values="0 0;0 0;-156 0;-156 0;0 0;0 0"/>
+</g>
+<g >
+<rect x="568" y="282" width="38" height="18" rx="2" fill="#0a5f8a" stroke="#1c1c28" stroke-width="2" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.5;1" values="0 0;0 0;-312 0;-312 0;0 0;0 0"/>
+</g>
+<g >
+<rect x="620" y="284" width="38" height="16" rx="2" fill="#0a5f8a" stroke="#1c1c28" stroke-width="2" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.5;1" values="0 0;0 0;-104 0;-104 0;0 0;0 0"/>
+</g>
+<g >
+<rect x="672" y="286" width="38" height="14" rx="2" fill="#0a5f8a" stroke="#1c1c28" stroke-width="2" />
+<animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.25;0.5;1" values="0 0;0 0;-260 0;-260 0;0 0;0 0"/>
+</g>
+<g >
+<line x1="100" y1="84" x2="242" y2="84" stroke="#a3470a" stroke-width="4" stroke-linecap="round"/><line x1="100" y1="84" x2="100" y2="94" stroke="#a3470a" stroke-width="4" stroke-linecap="round"/><line x1="242" y1="84" x2="242" y2="94" stroke="#a3470a" stroke-width="4" stroke-linecap="round"/><text x="254" y="92" font-size="18" font-weight="700" fill="#a3470a" text-anchor="start" >Stopwords</text>
+<animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06;0.1;0.5;0.54;0.6;0.75;0.9;0.95;1" values="1;1;0;0;1;1;0;0;1;1"/>
+</g>
+<text x="540" y="340" font-size="18" font-weight="700" fill="#0a5f8a" text-anchor="middle" >Rare words: long tail</text>
+<line x1="540" y1="322" x2="540.0" y2="316.0" stroke="#0a5f8a" stroke-width="3" stroke-linecap="round"/><polygon points="540,306 545.0,316.0 535.0,316.0" fill="#0a5f8a"/>
+</svg>

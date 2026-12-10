@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 334" width="640" height="334" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">BM25 term score against repeats</title>
+<desc id="d">Five bars for 1, 2, 4, 8 and 16 repeats. The bars grow more slowly and stay under the cap of 2.5.</desc>
+<rect width="640" height="334" fill="#ffffff"/>
+<line x1="50" y1="250" x2="610" y2="250" stroke="#1c1c28" stroke-width="3" stroke-linecap="round"/>
+<line x1="50" y1="50.0" x2="610" y2="50.0" stroke="#b3261e" stroke-width="3" stroke-linecap="round"/>
+<text x="56" y="42.0" font-size="14" font-weight="700" fill="#b3261e" text-anchor="start" >cap = k1 + 1 = 2.5</text>
+<rect x="70" y="170.0" width="80" height="80.0" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<text x="110" y="198.0" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >1.00</text>
+<text x="110" y="276" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >tf = 1</text>
+<rect x="178" y="135.71428571428572" width="80" height="114.28571428571429" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<text x="218" y="163.71428571428572" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >1.43</text>
+<text x="218" y="276" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >tf = 2</text>
+<rect x="286" y="104.54545454545456" width="80" height="145.45454545454544" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<text x="326" y="132.54545454545456" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >1.82</text>
+<text x="326" y="276" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >tf = 4</text>
+<rect x="394" y="81.57894736842107" width="80" height="168.42105263157893" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<text x="434" y="109.57894736842107" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >2.11</text>
+<text x="434" y="276" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >tf = 8</text>
+<rect x="502" y="67.14285714285717" width="80" height="182.85714285714283" rx="4" fill="#cfe6f3" stroke="#0a5f8a" stroke-width="2" />
+<text x="542" y="95.14285714285717" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >2.29</text>
+<text x="542" y="276" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >tf = 16</text>
+<text x="320" y="314" font-size="16" font-weight="700" fill="#1c1c28" text-anchor="middle" >Each extra repeat adds less. The score never passes the cap.</text>
+</svg>
