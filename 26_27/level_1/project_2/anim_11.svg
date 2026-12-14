@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="lesson11-title lesson11-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="lesson11-title">Trace a learned rule</title>
+<desc id="lesson11-desc">Input gives 12. Then 12 &lt;= 10? gives No. Then Right leaf gives attack. </desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">Trace a learned rule</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="30" y="110" width="234" height="180" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.055;0.110;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="147" y="153" fill="#8cb9ff" font-size="19" text-anchor="middle" font-weight="700">Input</text>
+<line x1="48" y1="177" x2="246" y2="177" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="147" y="239" fill="#f4f7ff" font-size="19" text-anchor="middle" font-weight="700">12</text>
+</g>
+<g data-role="connected-marks">
+<line x1="274" y1="201" x2="302" y2="201" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.229;0.284;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+</line>
+<line x1="295" y1="195" x2="302" y2="201" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="295" y1="207" x2="302" y2="201" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<g data-role="panel">
+<rect x="313" y="110" width="234" height="180" rx="12" fill="#15253e" stroke="#ffd38a" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.403;0.458;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="430" y="153" fill="#ffd38a" font-size="19" text-anchor="middle" font-weight="700">12 &lt;= 10?</text>
+<line x1="331" y1="177" x2="529" y2="177" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="430" y="239" fill="#f4f7ff" font-size="19" text-anchor="middle" font-weight="700">No</text>
+</g>
+<g data-role="connected-marks">
+<line x1="557" y1="201" x2="585" y2="201" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.577;0.632;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+</line>
+<line x1="578" y1="195" x2="585" y2="201" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="578" y1="207" x2="585" y2="201" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<g data-role="panel">
+<rect x="596" y="110" width="234" height="180" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.751;0.806;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="713" y="153" fill="#6ee7bc" font-size="19" text-anchor="middle" font-weight="700">Right leaf</text>
+<line x1="614" y1="177" x2="812" y2="177" stroke="#6ee7bc" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="713" y="239" fill="#f4f7ff" font-size="19" text-anchor="middle" font-weight="700">attack</text>
+</g>
+<circle cx="815" cy="319" r="10" fill="#6ee7bc">
+<animate attributeName="cx" values="45;45;815;815;45" keyTimes="0;0.09;0.680;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+</circle>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">Compare the value with the threshold to choose a branch.</text>
+</svg>

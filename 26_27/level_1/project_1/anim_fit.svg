@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="fit-title fit-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="fit-title">Draw a line through the trend</title>
+<desc id="fit-desc">Each row gives hours of light and plant height. The dots rise together.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">Draw a line through the trend</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="44" y="115" fill="#8cb9ff" font-size="19" text-anchor="start" font-weight="700">Light (h)</text>
+<text x="171" y="115" fill="#6ee7bc" font-size="19" text-anchor="start" font-weight="700">Height (cm)</text>
+<text x="342" y="115" fill="#bccce2" font-size="19" text-anchor="start">Height (cm)</text>
+<text x="816" y="331" fill="#bccce2" font-size="19" text-anchor="end">Light (h)</text>
+<g data-role="connected-marks">
+<line x1="367" y1="129" x2="367" y2="287" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="367" y1="287" x2="819" y2="287" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<text x="347" y="294" fill="#bccce2" font-size="18" text-anchor="end">0</text>
+<g data-role="panel">
+<rect x="32" y="133" width="260" height="42" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.055;0.110;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="87" y="162" fill="#8cb9ff" font-size="22" text-anchor="middle" font-weight="700">1</text>
+<text x="222" y="162" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">2</text>
+</g>
+<text x="468" y="313" fill="#bccce2" font-size="18" text-anchor="middle">1</text>
+<text x="347" y="257" fill="#bccce2" font-size="18" text-anchor="end">2</text>
+<g data-role="panel">
+<rect x="32" y="184" width="260" height="42" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.156;0.211;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="87" y="213" fill="#8cb9ff" font-size="22" text-anchor="middle" font-weight="700">2</text>
+<text x="222" y="213" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">5</text>
+</g>
+<text x="569" y="313" fill="#bccce2" font-size="18" text-anchor="middle">2</text>
+<text x="347" y="203" fill="#bccce2" font-size="18" text-anchor="end">5</text>
+<g data-role="panel">
+<rect x="32" y="235" width="260" height="42" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.257;0.312;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="87" y="264" fill="#8cb9ff" font-size="22" text-anchor="middle" font-weight="700">3</text>
+<text x="222" y="264" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">5</text>
+</g>
+<text x="670" y="313" fill="#bccce2" font-size="18" text-anchor="middle">3</text>
+<g data-role="panel">
+<rect x="32" y="286" width="260" height="42" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.358;0.413;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="87" y="315" fill="#8cb9ff" font-size="22" text-anchor="middle" font-weight="700">4</text>
+<text x="222" y="315" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">8</text>
+</g>
+<text x="771" y="313" fill="#bccce2" font-size="18" text-anchor="middle">4</text>
+<text x="347" y="149" fill="#bccce2" font-size="18" text-anchor="end">8</text>
+<g data-role="connected-marks">
+<circle cx="468" cy="251" r="9" fill="#ffd38a">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.125;0.180;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+</circle>
+<circle cx="569" cy="197" r="9" fill="#ffd38a">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.226;0.281;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+</circle>
+<circle cx="670" cy="197" r="9" fill="#ffd38a">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.326;0.381;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+</circle>
+<circle cx="771" cy="143" r="9" fill="#ffd38a">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.427;0.482;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+</circle>
+<line x1="394" y1="269.34" x2="805" y2="137.49" stroke="#6ee7bc" stroke-width="4" stroke-linecap="round" stroke-dasharray="440">
+<animate attributeName="stroke-dashoffset" values="440;440;0;0;440" keyTimes="0;.5;.82;.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+</line>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">Follow the middle of the pattern.</text>
+</svg>

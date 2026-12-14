@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="th02-title th02-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="th02-title">Reading a visual ROC curve</title>
+<desc id="th02-desc">An ROC curve plots True Positive Rate against False Positive Rate across all dials.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">Reading a visual ROC curve</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="30" y="102" width="380" height="218" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.055;0.110;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="220" y="142" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">Top-Left Corner = Strong</text>
+<line x1="55" y1="162" x2="385" y2="162" stroke="#6ee7bc" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="220" y="208" fill="#f4f7ff" font-size="19" text-anchor="middle">High Catch Rate (TPR near 1.0)</text>
+<text x="220" y="248" fill="#f4f7ff" font-size="19" text-anchor="middle">Low False Alarm Rate (FPR near 0)</text>
+<text x="220" y="288" fill="#ffd38a" font-size="18" text-anchor="middle" font-weight="700">Bigger area = stronger model</text>
+</g>
+<g data-role="panel">
+<rect x="450" y="102" width="380" height="218" rx="12" fill="#15253e" stroke="#f6a9c7" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.490;0.545;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="640" y="142" fill="#f6a9c7" font-size="22" text-anchor="middle" font-weight="700">Diagonal Line = Coin Flip</text>
+<line x1="475" y1="162" x2="805" y2="162" stroke="#f6a9c7" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="640" y="208" fill="#f4f7ff" font-size="19" text-anchor="middle">TPR equals FPR (no skill)</text>
+<text x="640" y="248" fill="#f6a9c7" font-size="19" text-anchor="middle" font-weight="700">AUC area = 0.50</text>
+<text x="640" y="288" fill="#bccce2" font-size="18" text-anchor="middle">Real models curve far above it</text>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">Read an ROC curve visually: closer to top-left means a stronger model.</text>
+</svg>

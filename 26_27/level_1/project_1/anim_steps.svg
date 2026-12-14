@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="d02b-title d02b-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="d02b-title">From data to a prediction</title>
+<desc id="d02b-desc">Five steps go from collecting data to using a trained and tested model.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">From data to a prediction</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="30" y="145" width="140" height="141" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.055;0.110;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<circle cx="100" cy="173" r="5" fill="#8cb9ff">
+</circle>
+<text x="100" y="220" fill="#8cb9ff" font-size="23" text-anchor="middle" font-weight="700">Collect</text>
+<text x="100" y="256" fill="#f4f7ff" font-size="19" text-anchor="middle">Get data</text>
+</g>
+<g data-role="connected-marks">
+<line x1="175" y1="215" x2="190" y2="215" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="183" y1="209" x2="190" y2="215" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="183" y1="221" x2="190" y2="215" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<g data-role="panel">
+<rect x="195" y="145" width="140" height="141" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.203;0.258;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<circle cx="265" cy="173" r="5" fill="#8cb9ff">
+</circle>
+<text x="265" y="220" fill="#8cb9ff" font-size="23" text-anchor="middle" font-weight="700">Prepare</text>
+<text x="265" y="256" fill="#f4f7ff" font-size="19" text-anchor="middle">Check values</text>
+</g>
+<g data-role="connected-marks">
+<line x1="340" y1="215" x2="355" y2="215" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="348" y1="209" x2="355" y2="215" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="348" y1="221" x2="355" y2="215" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<g data-role="panel">
+<rect x="360" y="145" width="140" height="141" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.351;0.406;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<circle cx="430" cy="173" r="5" fill="#6ee7bc">
+</circle>
+<text x="430" y="220" fill="#6ee7bc" font-size="23" text-anchor="middle" font-weight="700">Train</text>
+<text x="430" y="256" fill="#f4f7ff" font-size="19" text-anchor="middle">Fit the model</text>
+</g>
+<g data-role="connected-marks">
+<line x1="505" y1="215" x2="520" y2="215" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="513" y1="209" x2="520" y2="215" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="513" y1="221" x2="520" y2="215" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<g data-role="panel">
+<rect x="525" y="145" width="140" height="141" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.499;0.554;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<circle cx="595" cy="173" r="5" fill="#6ee7bc">
+</circle>
+<text x="595" y="220" fill="#6ee7bc" font-size="23" text-anchor="middle" font-weight="700">Test</text>
+<text x="595" y="256" fill="#f4f7ff" font-size="19" text-anchor="middle">Check errors</text>
+</g>
+<g data-role="connected-marks">
+<line x1="670" y1="215" x2="685" y2="215" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="678" y1="209" x2="685" y2="215" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="678" y1="221" x2="685" y2="215" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<g data-role="panel">
+<rect x="690" y="145" width="140" height="141" rx="12" fill="#15253e" stroke="#ffd38a" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.647;0.702;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<circle cx="760" cy="173" r="5" fill="#ffd38a">
+</circle>
+<text x="760" y="220" fill="#ffd38a" font-size="23" text-anchor="middle" font-weight="700">Use</text>
+<text x="760" y="256" fill="#f4f7ff" font-size="19" text-anchor="middle">Predict</text>
+</g>
+<circle cx="760" cy="111" r="10" fill="#ffd38a">
+<animate attributeName="cx" values="100;100;760;760;100" keyTimes="0;0.08;0.670;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+</circle>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">Test the model before you use it on new examples.</text>
+</svg>

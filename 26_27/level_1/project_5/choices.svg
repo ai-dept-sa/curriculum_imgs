@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="510" viewBox="0 0 960 510" role="img" aria-labelledby="model-choices-title model-choices-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="model-choices-title">Which model fits the task?</title>
+<desc id="model-choices-desc">Compare five starting points. Linear regression fits a trend for a number. A decision tree gives a route of questions. KNN looks at similar examples. An MLP combines inputs through hidden layers. Reinforcement learning uses rewards from a series of actions.</desc>
+<rect width="960" height="510" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="54" fill="#f4f7ff" font-size="33" text-anchor="start" font-weight="700">Which model fits the task?</text>
+<line x1="30" y1="76" x2="930" y2="76" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="54" y="112" fill="#bccce2" font-size="21" text-anchor="start" font-weight="700">Model</text>
+<text x="331" y="112" fill="#bccce2" font-size="21" text-anchor="start" font-weight="700">Try it when</text>
+<g data-role="panel">
+<rect x="30" y="126" width="900" height="53" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<circle cx="53" cy="152" r="5" fill="#8cb9ff">
+</circle>
+<text x="72" y="159" fill="#8cb9ff" font-size="21" text-anchor="start" font-weight="700">Linear regression</text>
+<text x="331" y="159" fill="#f4f7ff" font-size="21" text-anchor="start">A straight-line trend can predict a number.</text>
+</g>
+<g data-role="panel">
+<rect x="30" y="188" width="900" height="53" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<circle cx="53" cy="214" r="5" fill="#6ee7bc">
+</circle>
+<text x="72" y="221" fill="#6ee7bc" font-size="21" text-anchor="start" font-weight="700">Decision tree</text>
+<text x="331" y="221" fill="#f4f7ff" font-size="21" text-anchor="start">A sequence of questions can explain a prediction.</text>
+</g>
+<g data-role="panel">
+<rect x="30" y="250" width="900" height="53" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<circle cx="53" cy="276" r="5" fill="#ffd38a">
+</circle>
+<text x="72" y="283" fill="#ffd38a" font-size="21" text-anchor="start" font-weight="700">KNN</text>
+<text x="331" y="283" fill="#f4f7ff" font-size="21" text-anchor="start">Similar examples are likely to have the same class.</text>
+</g>
+<g data-role="panel">
+<rect x="30" y="312" width="900" height="53" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<circle cx="53" cy="338" r="5" fill="#f6a9c7">
+</circle>
+<text x="72" y="345" fill="#f6a9c7" font-size="21" text-anchor="start" font-weight="700">Neural network (MLP)</text>
+<text x="331" y="345" fill="#f4f7ff" font-size="21" text-anchor="start">Features combine in patterns that are hard to describe.</text>
+</g>
+<g data-role="panel">
+<rect x="30" y="374" width="900" height="53" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<circle cx="53" cy="400" r="5" fill="#8cb9ff">
+</circle>
+<text x="72" y="407" fill="#8cb9ff" font-size="21" text-anchor="start" font-weight="700">Reinforcement learning</text>
+<text x="331" y="407" fill="#f4f7ff" font-size="21" text-anchor="start">Rewards guide a series of actions towards a goal.</text>
+</g>
+<line x1="30" y1="454" x2="930" y2="454" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="486" fill="#bccce2" font-size="20" text-anchor="start">Start with the task and the kind of feedback available.</text>
+</svg>

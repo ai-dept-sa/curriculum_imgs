@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="fit-title fit-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="fit-title">When to fit a straight line</title>
+<desc id="fit-desc">Three scatter plots show a rising cluster, a falling cluster and a curved pattern. A straight line fits the rising and falling clusters. The pink straight line misses the curved pattern.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">When to fit a straight line</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="30" y="101" width="250" height="221" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<text x="155" y="132" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">Rising pattern</text>
+<g data-role="connected-marks">
+<line x1="65" y1="150" x2="65" y2="268" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="65" y1="268" x2="256" y2="268" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<text x="46" y="165" fill="#bccce2" font-size="19" text-anchor="start">y</text>
+<text x="245" y="289" fill="#bccce2" font-size="19" text-anchor="start">x</text>
+<g data-role="connected-marks">
+<line x1="70" y1="250" x2="249" y2="162" stroke="#bccce2" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 7">
+</line>
+<circle cx="77" cy="245" r="4.5" fill="#6ee7bc">
+</circle>
+<circle cx="95" cy="240" r="4.5" fill="#6ee7bc">
+</circle>
+<circle cx="116" cy="216" r="4.5" fill="#6ee7bc">
+</circle>
+<circle cx="136" cy="222" r="4.5" fill="#6ee7bc">
+</circle>
+<circle cx="155" cy="203" r="4.5" fill="#6ee7bc">
+</circle>
+<circle cx="173" cy="193" r="4.5" fill="#6ee7bc">
+</circle>
+<circle cx="186" cy="200" r="4.5" fill="#6ee7bc">
+</circle>
+<circle cx="207" cy="178" r="4.5" fill="#6ee7bc">
+</circle>
+<circle cx="226" cy="168" r="4.5" fill="#6ee7bc">
+</circle>
+<circle cx="241" cy="172" r="4.5" fill="#6ee7bc">
+</circle>
+</g>
+<text x="155" y="309" fill="#6ee7bc" font-size="20" text-anchor="middle" font-weight="700">Fit a straight line</text>
+</g>
+<g data-role="panel">
+<rect x="305" y="101" width="250" height="221" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<text x="430" y="132" fill="#8cb9ff" font-size="22" text-anchor="middle" font-weight="700">Falling pattern</text>
+<g data-role="connected-marks">
+<line x1="340" y1="150" x2="340" y2="268" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="340" y1="268" x2="531" y2="268" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<text x="321" y="165" fill="#bccce2" font-size="19" text-anchor="start">y</text>
+<text x="520" y="289" fill="#bccce2" font-size="19" text-anchor="start">x</text>
+<g data-role="connected-marks">
+<line x1="345" y1="162" x2="524" y2="250" stroke="#bccce2" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 7">
+</line>
+<circle cx="352" cy="171" r="4.5" fill="#8cb9ff">
+</circle>
+<circle cx="373" cy="169" r="4.5" fill="#8cb9ff">
+</circle>
+<circle cx="391" cy="188" r="4.5" fill="#8cb9ff">
+</circle>
+<circle cx="409" cy="188" r="4.5" fill="#8cb9ff">
+</circle>
+<circle cx="426" cy="209" r="4.5" fill="#8cb9ff">
+</circle>
+<circle cx="450" cy="207" r="4.5" fill="#8cb9ff">
+</circle>
+<circle cx="472" cy="230" r="4.5" fill="#8cb9ff">
+</circle>
+<circle cx="488" cy="228" r="4.5" fill="#8cb9ff">
+</circle>
+<circle cx="502" cy="241" r="4.5" fill="#8cb9ff">
+</circle>
+<circle cx="516" cy="239" r="4.5" fill="#8cb9ff">
+</circle>
+</g>
+<text x="430" y="309" fill="#8cb9ff" font-size="20" text-anchor="middle" font-weight="700">Fit a straight line</text>
+</g>
+<g data-role="panel">
+<rect x="580" y="101" width="250" height="221" rx="12" fill="#15253e" stroke="#ffd38a" stroke-width="2"/>
+<text x="705" y="132" fill="#ffd38a" font-size="22" text-anchor="middle" font-weight="700">Curved pattern</text>
+<g data-role="connected-marks">
+<line x1="615" y1="150" x2="615" y2="268" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="615" y1="268" x2="806" y2="268" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<text x="596" y="165" fill="#bccce2" font-size="19" text-anchor="start">y</text>
+<text x="795" y="289" fill="#bccce2" font-size="19" text-anchor="start">x</text>
+<g data-role="connected-marks">
+<line x1="620" y1="209.6" x2="799" y2="208.8" stroke="#f6a9c7" stroke-width="3" stroke-linecap="round">
+</line>
+<circle cx="627" cy="172" r="4.5" fill="#ffd38a">
+</circle>
+<circle cx="646" cy="188" r="4.5" fill="#ffd38a">
+</circle>
+<circle cx="661" cy="219" r="4.5" fill="#ffd38a">
+</circle>
+<circle cx="681" cy="232" r="4.5" fill="#ffd38a">
+</circle>
+<circle cx="701" cy="242" r="4.5" fill="#ffd38a">
+</circle>
+<circle cx="723" cy="237" r="4.5" fill="#ffd38a">
+</circle>
+<circle cx="742" cy="228" r="4.5" fill="#ffd38a">
+</circle>
+<circle cx="758" cy="209" r="4.5" fill="#ffd38a">
+</circle>
+<circle cx="774" cy="195" r="4.5" fill="#ffd38a">
+</circle>
+<circle cx="791" cy="170" r="4.5" fill="#ffd38a">
+</circle>
+</g>
+<text x="705" y="309" fill="#ffd38a" font-size="20" text-anchor="middle" font-weight="700">Try a curved model</text>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">Each dot shows a row of data. The pink line misses the curved pattern.</text>
+</svg>

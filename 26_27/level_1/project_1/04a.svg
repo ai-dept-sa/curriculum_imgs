@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="d04a-title d04a-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="d04a-title">Find the range in five scores</title>
+<desc id="d04a-desc">The sorted values are 2, 4, 7, 9 and 12. The range is 10.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">Find the range in five scores</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="100" y="127" fill="#8cb9ff" font-size="21" text-anchor="middle" font-weight="700">Minimum</text>
+<text x="760" y="127" fill="#6ee7bc" font-size="21" text-anchor="middle" font-weight="700">Maximum</text>
+<g data-role="panel">
+<rect x="47" y="146" width="106" height="60" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<text x="100" y="185" fill="#f4f7ff" font-size="26" text-anchor="middle" font-weight="700">2</text>
+</g>
+<g data-role="panel">
+<rect x="212" y="146" width="106" height="60" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="265" y="185" fill="#f4f7ff" font-size="26" text-anchor="middle" font-weight="700">4</text>
+</g>
+<g data-role="panel">
+<rect x="377" y="146" width="106" height="60" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="430" y="185" fill="#f4f7ff" font-size="26" text-anchor="middle" font-weight="700">7</text>
+</g>
+<g data-role="panel">
+<rect x="542" y="146" width="106" height="60" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="595" y="185" fill="#f4f7ff" font-size="26" text-anchor="middle" font-weight="700">9</text>
+</g>
+<g data-role="panel">
+<rect x="707" y="146" width="106" height="60" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<text x="760" y="185" fill="#f4f7ff" font-size="26" text-anchor="middle" font-weight="700">12</text>
+</g>
+<g data-role="connected-marks">
+<line x1="100" y1="218" x2="100" y2="243" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="100" y1="243" x2="760" y2="243" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="760" y1="243" x2="760" y2="218" stroke="#6ee7bc" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<g data-role="panel">
+<rect x="263" y="263" width="334" height="55" rx="12" fill="#15253e" stroke="#ffd38a" stroke-width="2"/>
+<text x="430" y="299" fill="#ffd38a" font-size="24" text-anchor="middle" font-weight="700">Range = 12 − 2 = 10</text>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">Subtract the minimum from the maximum to find the range.</text>
+</svg>

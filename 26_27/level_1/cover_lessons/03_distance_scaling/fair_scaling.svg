@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="ds02-title ds02-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="ds02-title">Why big numbers hijack unscaled KNN</title>
+<desc id="ds02-desc">Weight ranges up to 4000 g while map blocks only go from 1 to 10.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">Why big numbers hijack unscaled KNN</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="30" y="102" width="360" height="218" rx="12" fill="#15253e" stroke="#f6a9c7" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.055;0.110;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="210" y="142" fill="#f6a9c7" font-size="22" text-anchor="middle" font-weight="700">Before Scaling (Unfair!)</text>
+<line x1="55" y1="162" x2="365" y2="162" stroke="#f6a9c7" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="210" y="208" fill="#f4f7ff" font-size="19" text-anchor="middle">x_block: 1 to 10</text>
+<text x="210" y="246" fill="#f6a9c7" font-size="19" text-anchor="middle" font-weight="700">weight_g: 200 to 4000</text>
+<text x="210" y="288" fill="#bccce2" font-size="18" text-anchor="middle">Grams drown out the map!</text>
+</g>
+<g data-role="connected-marks">
+<line x1="405" y1="210" x2="455" y2="210" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.333;0.388;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+</line>
+<line x1="448" y1="204" x2="455" y2="210" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="448" y1="216" x2="455" y2="210" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<g data-role="panel">
+<rect x="470" y="102" width="360" height="218" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.577;0.632;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="650" y="142" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">After Min-Max (Fair!)</text>
+<line x1="495" y1="162" x2="805" y2="162" stroke="#6ee7bc" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="650" y="208" fill="#6ee7bc" font-size="19" text-anchor="middle">x_block: 0.0 to 1.0</text>
+<text x="650" y="246" fill="#6ee7bc" font-size="19" text-anchor="middle" font-weight="700">weight_g: 0.0 to 1.0</text>
+<text x="650" y="288" fill="#bccce2" font-size="18" text-anchor="middle">Every clue gets an equal voice</text>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">Scaling puts every feature onto the same 0 to 1 ruler.</text>
+</svg>

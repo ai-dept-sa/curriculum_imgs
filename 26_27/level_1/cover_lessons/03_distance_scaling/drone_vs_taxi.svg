@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="ds01-title ds01-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="ds01-title">Drone straight line vs Taxi city blocks</title>
+<desc id="ds01-desc">Between (1, 1) and (4, 5), a taxi walks 7 blocks while a drone flies 5 blocks.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">Drone straight line vs Taxi city blocks</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="30" y="102" width="380" height="218" rx="12" fill="#15253e" stroke="#ffd38a" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.055;0.110;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="220" y="142" fill="#ffd38a" font-size="22" text-anchor="middle" font-weight="700">Taxi Route (City Blocks)</text>
+<line x1="55" y1="162" x2="385" y2="162" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="220" y="205" fill="#f4f7ff" font-size="19" text-anchor="middle">3 blocks east + 4 blocks north</text>
+<text x="220" y="248" fill="#ffd38a" font-size="21" text-anchor="middle" font-weight="700">Total distance = 7 blocks</text>
+<text x="220" y="290" fill="#bccce2" font-size="18" text-anchor="middle">Called Manhattan distance</text>
+</g>
+<g data-role="panel">
+<rect x="450" y="102" width="380" height="218" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.490;0.545;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="640" y="142" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">Drone Route (Straight Line)</text>
+<line x1="475" y1="162" x2="805" y2="162" stroke="#6ee7bc" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="640" y="205" fill="#f4f7ff" font-size="19" text-anchor="middle">Cuts diagonally across the grid</text>
+<text x="640" y="248" fill="#6ee7bc" font-size="21" text-anchor="middle" font-weight="700">Total distance = 5.0 blocks</text>
+<text x="640" y="290" fill="#bccce2" font-size="18" text-anchor="middle">Called Euclidean distance</text>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">3 + 4 = 7 for a taxi, while a 3-4-5 diagonal gives 5 for a drone.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="bw02-title bw02-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="bw02-title">Counting trigger words to catch spam</title>
+<desc id="bw02-desc">Safe messages score 0 or 1 hits. Messages with 2 or more hits trigger the spam flag.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">Counting trigger words to catch spam</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="30" y="105" width="380" height="212" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.055;0.110;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="220" y="145" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">Safe School Email</text>
+<line x1="55" y1="165" x2="385" y2="165" stroke="#6ee7bc" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="220" y="210" fill="#f4f7ff" font-size="19" text-anchor="middle">&#x27;free maths help friday&#x27;</text>
+<text x="220" y="250" fill="#bccce2" font-size="19" text-anchor="middle">Trigger hits: 1 (&#x27;free&#x27;)</text>
+<text x="220" y="290" fill="#6ee7bc" font-size="21" text-anchor="middle" font-weight="700">1 &lt; 2  -&gt;  SAFE</text>
+</g>
+<g data-role="panel">
+<rect x="450" y="105" width="380" height="212" rx="12" fill="#15253e" stroke="#f6a9c7" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.490;0.545;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="640" y="145" fill="#f6a9c7" font-size="22" text-anchor="middle" font-weight="700">Spam Message</text>
+<line x1="475" y1="165" x2="805" y2="165" stroke="#f6a9c7" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="640" y="210" fill="#f4f7ff" font-size="19" text-anchor="middle">&#x27;win free prize click&#x27;</text>
+<text x="640" y="250" fill="#bccce2" font-size="19" text-anchor="middle">Trigger hits: 4</text>
+<text x="640" y="290" fill="#f6a9c7" font-size="21" text-anchor="middle" font-weight="700">4 &gt;= 2  -&gt;  SPAM</text>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">A cutoff of 2 trigger hits keeps safe messages out of the spam bin.</text>
+</svg>

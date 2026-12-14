@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="d06b-title d06b-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="d06b-title">From prediction gaps to squared errors</title>
+<desc id="d06b-desc">A gap of 2 gives a squared error of 4. A gap of 3 gives 9.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">From prediction gaps to squared errors</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="49" y="129" fill="#bccce2" font-size="22" text-anchor="start" font-weight="700">Actual</text>
+<text x="217" y="129" fill="#bccce2" font-size="22" text-anchor="start" font-weight="700">Prediction</text>
+<text x="418" y="129" fill="#bccce2" font-size="22" text-anchor="start" font-weight="700">Gap</text>
+<text x="619" y="129" fill="#bccce2" font-size="22" text-anchor="start" font-weight="700">Squared error</text>
+<g data-role="panel">
+<rect x="30" y="148" width="800" height="69" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.064;0.119;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="49" y="191" fill="#8cb9ff" font-size="25" text-anchor="start" font-weight="700">8</text>
+<text x="217" y="191" fill="#6ee7bc" font-size="25" text-anchor="start" font-weight="700">6</text>
+<g data-role="panel">
+<rect x="402" y="158" width="124" height="49" rx="12" fill="#15253e" stroke="#ffd38a" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.163;0.218;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="418" y="191" fill="#ffd38a" font-size="24" text-anchor="start" font-weight="700">2</text>
+</g>
+<g data-role="connected-marks">
+<line x1="543" y1="182" x2="589" y2="182" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.203;0.258;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+</line>
+<line x1="582" y1="176" x2="589" y2="182" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="582" y1="188" x2="589" y2="182" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<g data-role="panel">
+<rect x="603" y="158" width="199" height="49" rx="12" fill="#15253e" stroke="#f6a9c7" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.299;0.354;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="619" y="191" fill="#f6a9c7" font-size="23" text-anchor="start" font-weight="700">2 × 2 = 4</text>
+</g>
+</g>
+<g data-role="panel">
+<rect x="30" y="231" width="800" height="69" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.499;0.554;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="49" y="274" fill="#8cb9ff" font-size="25" text-anchor="start" font-weight="700">8</text>
+<text x="217" y="274" fill="#6ee7bc" font-size="25" text-anchor="start" font-weight="700">11</text>
+<g data-role="panel">
+<rect x="402" y="241" width="124" height="49" rx="12" fill="#15253e" stroke="#ffd38a" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.598;0.653;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="418" y="274" fill="#ffd38a" font-size="24" text-anchor="start" font-weight="700">3</text>
+</g>
+<g data-role="connected-marks">
+<line x1="543" y1="265" x2="589" y2="265" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.638;0.693;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+</line>
+<line x1="582" y1="259" x2="589" y2="265" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="582" y1="271" x2="589" y2="265" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<g data-role="panel">
+<rect x="603" y="241" width="199" height="49" rx="12" fill="#15253e" stroke="#f6a9c7" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.734;0.789;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="619" y="274" fill="#f6a9c7" font-size="23" text-anchor="start" font-weight="700">3 × 3 = 9</text>
+</g>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">Multiply each gap by itself to get its squared error.</text>
+</svg>

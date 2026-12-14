@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="d03a-title d03a-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="d03a-title">Four Python data types</title>
+<desc id="d03a-desc">The examples show an integer, a float, a string that contains a digit, and a Boolean.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">Four Python data types</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="30" y="98" width="385" height="104" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="51" y="134" fill="#8cb9ff" font-size="23" text-anchor="start" font-weight="700">Integer</text>
+<text x="51" y="175" fill="#bccce2" font-size="19" text-anchor="start">Whole number</text>
+<g data-role="panel">
+<rect x="315" y="119" width="80" height="58" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<text x="355" y="155" fill="#8cb9ff" font-size="22" text-anchor="middle" font-weight="700">7</text>
+</g>
+</g>
+<g data-role="panel">
+<rect x="445" y="98" width="385" height="104" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="466" y="134" fill="#6ee7bc" font-size="23" text-anchor="start" font-weight="700">Float</text>
+<text x="466" y="175" fill="#bccce2" font-size="19" text-anchor="start">Number with a decimal point</text>
+<g data-role="panel">
+<rect x="730" y="119" width="80" height="58" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<text x="770" y="155" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">7.5</text>
+</g>
+</g>
+<g data-role="panel">
+<rect x="30" y="217" width="385" height="104" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="51" y="253" fill="#ffd38a" font-size="23" text-anchor="start" font-weight="700">String</text>
+<text x="51" y="294" fill="#bccce2" font-size="19" text-anchor="start">Text inside quotation marks</text>
+<g data-role="panel">
+<rect x="315" y="238" width="80" height="58" rx="12" fill="#15253e" stroke="#ffd38a" stroke-width="2"/>
+<text x="355" y="274" fill="#ffd38a" font-size="22" text-anchor="middle" font-weight="700">&quot;7&quot;</text>
+</g>
+</g>
+<g data-role="panel">
+<rect x="445" y="217" width="385" height="104" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="466" y="253" fill="#f6a9c7" font-size="23" text-anchor="start" font-weight="700">Boolean</text>
+<text x="466" y="294" fill="#bccce2" font-size="19" text-anchor="start">True or False</text>
+<g data-role="panel">
+<rect x="730" y="238" width="80" height="58" rx="12" fill="#15253e" stroke="#f6a9c7" stroke-width="2"/>
+<text x="770" y="274" fill="#f6a9c7" font-size="22" text-anchor="middle" font-weight="700">True</text>
+</g>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">Quotation marks make the digit 7 a string.</text>
+</svg>

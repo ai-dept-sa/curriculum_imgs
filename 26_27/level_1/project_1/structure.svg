@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="510" viewBox="0 0 960 510" role="img" aria-labelledby="linear-structure-title linear-structure-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="linear-structure-title">Read a linear regression line</title>
+<desc id="linear-structure-desc">The line y equals two x plus two crosses the y-axis at two. At x equals three, the prediction is eight and the actual value is ten. The vertical residual is two.</desc>
+<rect width="960" height="510" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="54" fill="#f4f7ff" font-size="33" text-anchor="start" font-weight="700">Read a linear regression line</text>
+<line x1="30" y1="76" x2="930" y2="76" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="66" y="112" fill="#bccce2" font-size="20" text-anchor="start" font-weight="700">Output y</text>
+<text x="490" y="432" fill="#bccce2" font-size="20" text-anchor="start" font-weight="700">Input x</text>
+<g data-role="connected-marks">
+<line x1="96" y1="132" x2="96" y2="410" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="96" y1="410" x2="548" y2="410" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="90" y1="410" x2="96" y2="410" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="90" y1="358" x2="96" y2="358" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="90" y1="306" x2="96" y2="306" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="90" y1="254" x2="96" y2="254" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="90" y1="202" x2="96" y2="202" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="90" y1="150" x2="96" y2="150" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="188" y1="410" x2="188" y2="416" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="280" y1="410" x2="280" y2="416" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="372" y1="410" x2="372" y2="416" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="464" y1="410" x2="464" y2="416" stroke="#bccce2" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="96" y1="358" x2="464" y2="150" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="188" y1="306" x2="280" y2="306" stroke="#ffd38a" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 7">
+</line>
+<line x1="280" y1="306" x2="280" y2="254" stroke="#ffd38a" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 7">
+</line>
+<line x1="372" y1="218" x2="372" y2="401" stroke="#385371" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 7">
+</line>
+<line x1="372" y1="150" x2="372" y2="202" stroke="#f6a9c7" stroke-width="4" stroke-linecap="round">
+</line>
+<circle cx="96" cy="358" r="7" fill="#6ee7bc">
+</circle>
+<circle cx="372" cy="202" r="7" fill="#8cb9ff">
+</circle>
+<circle cx="372" cy="150" r="7" fill="#f6a9c7">
+</circle>
+</g>
+<text x="79" y="416" fill="#bccce2" font-size="18" text-anchor="end">0</text>
+<text x="79" y="364" fill="#bccce2" font-size="18" text-anchor="end">2</text>
+<text x="79" y="312" fill="#bccce2" font-size="18" text-anchor="end">4</text>
+<text x="79" y="260" fill="#bccce2" font-size="18" text-anchor="end">6</text>
+<text x="79" y="208" fill="#bccce2" font-size="18" text-anchor="end">8</text>
+<text x="79" y="156" fill="#bccce2" font-size="18" text-anchor="end">10</text>
+<text x="188" y="439" fill="#bccce2" font-size="18" text-anchor="middle">1</text>
+<text x="280" y="439" fill="#bccce2" font-size="18" text-anchor="middle">2</text>
+<text x="372" y="439" fill="#bccce2" font-size="18" text-anchor="middle">3</text>
+<text x="464" y="439" fill="#bccce2" font-size="18" text-anchor="middle">4</text>
+<text x="234" y="334" fill="#ffd38a" font-size="18" text-anchor="middle" font-weight="700">+1</text>
+<text x="291" y="293" fill="#ffd38a" font-size="18" text-anchor="start" font-weight="700">+2</text>
+<text x="356" y="156" fill="#f6a9c7" font-size="19" text-anchor="end" font-weight="700">Actual 10</text>
+<text x="400" y="237" fill="#8cb9ff" font-size="19" text-anchor="start" font-weight="700">Prediction 8</text>
+<text x="337" y="182" fill="#f6a9c7" font-size="19" text-anchor="end" font-weight="700">Gap 2</text>
+<g data-role="panel">
+<rect x="589" y="107" width="341" height="68" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<text x="607" y="137" fill="#8cb9ff" font-size="23" text-anchor="start" font-weight="700">y = mx + c</text>
+<text x="607" y="165" fill="#f4f7ff" font-size="19" text-anchor="start">For x = 3, 2 × 3 + 2 = 8</text>
+</g>
+<g data-role="panel">
+<rect x="589" y="195" width="341" height="68" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<text x="607" y="225" fill="#6ee7bc" font-size="23" text-anchor="start" font-weight="700">Intercept c = 2</text>
+<text x="607" y="253" fill="#f4f7ff" font-size="19" text-anchor="start">The output where x = 0.</text>
+</g>
+<g data-role="panel">
+<rect x="589" y="283" width="341" height="68" rx="12" fill="#15253e" stroke="#ffd38a" stroke-width="2"/>
+<text x="607" y="313" fill="#ffd38a" font-size="23" text-anchor="start" font-weight="700">Gradient m = 2</text>
+<text x="607" y="341" fill="#f4f7ff" font-size="19" text-anchor="start">Up 2 for each step right.</text>
+</g>
+<g data-role="panel">
+<rect x="589" y="371" width="341" height="68" rx="12" fill="#15253e" stroke="#f6a9c7" stroke-width="2"/>
+<text x="607" y="401" fill="#f6a9c7" font-size="23" text-anchor="start" font-weight="700">Residual = 2</text>
+<text x="607" y="429" fill="#f4f7ff" font-size="19" text-anchor="start">Actual − prediction = 10 − 8.</text>
+</g>
+<line x1="30" y1="454" x2="930" y2="454" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="486" fill="#bccce2" font-size="20" text-anchor="start">The line gives a prediction. The vertical gap shows how far it is from the actual value.</text>
+</svg>

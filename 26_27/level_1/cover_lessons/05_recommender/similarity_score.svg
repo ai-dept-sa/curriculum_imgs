@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="rc02-title rc02-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="rc02-title">Turning a taste gap into a match percentage</title>
+<desc id="rc02-desc">Gap 0 gives a 100% twin. Maximum gap 24 gives a 0% match.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">Turning a taste gap into a match percentage</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="30" y="108" width="250" height="206" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.055;0.110;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="155" y="148" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">Exact Twin</text>
+<line x1="50" y1="168" x2="260" y2="168" stroke="#6ee7bc" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="155" y="218" fill="#f4f7ff" font-size="20" text-anchor="middle">Gap = 0 / 24</text>
+<text x="155" y="266" fill="#6ee7bc" font-size="23" text-anchor="middle" font-weight="700">100% Match</text>
+</g>
+<g data-role="panel">
+<rect x="305" y="108" width="250" height="206" rx="12" fill="#15253e" stroke="#ffd38a" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.368;0.423;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="430" y="148" fill="#ffd38a" font-size="22" text-anchor="middle" font-weight="700">Close Friend</text>
+<line x1="325" y1="168" x2="535" y2="168" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="430" y="218" fill="#f4f7ff" font-size="20" text-anchor="middle">Gap = 6 / 24</text>
+<text x="430" y="266" fill="#ffd38a" font-size="23" text-anchor="middle" font-weight="700">75% Match</text>
+</g>
+<g data-role="panel">
+<rect x="580" y="108" width="250" height="206" rx="12" fill="#15253e" stroke="#f6a9c7" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.664;0.719;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="705" y="148" fill="#f6a9c7" font-size="22" text-anchor="middle" font-weight="700">Opposite Fan</text>
+<line x1="600" y1="168" x2="810" y2="168" stroke="#f6a9c7" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="705" y="218" fill="#f4f7ff" font-size="20" text-anchor="middle">Gap = 24 / 24</text>
+<text x="705" y="266" fill="#f6a9c7" font-size="23" text-anchor="middle" font-weight="700">0% Match</text>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">Formula: 100 * (1 - gap / 24) turns any gap into a 0 to 100% match.</text>
+</svg>

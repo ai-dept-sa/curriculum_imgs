@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="or01-title or01-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="or01-title">One giant spike pulls the mean, not the median</title>
+<desc id="or01-desc">Normal temperatures sit near 18 C. One 500 C glitch drags the mean up.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">One giant spike pulls the mean, not the median</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="30" y="102" width="380" height="218" rx="12" fill="#15253e" stroke="#f6a9c7" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.055;0.110;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="220" y="142" fill="#f6a9c7" font-size="22" text-anchor="middle" font-weight="700">Mean (Easily Fooled)</text>
+<line x1="55" y1="162" x2="385" y2="162" stroke="#f6a9c7" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="220" y="206" fill="#f4f7ff" font-size="20" text-anchor="middle">16, 18, 19, 20, 500</text>
+<text x="220" y="248" fill="#f6a9c7" font-size="22" text-anchor="middle" font-weight="700">Mean = 114.6 C</text>
+<text x="220" y="290" fill="#bccce2" font-size="18" text-anchor="middle">One glitch ruins the average</text>
+</g>
+<g data-role="panel">
+<rect x="450" y="102" width="380" height="218" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.490;0.545;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="640" y="142" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">Median (Middle Value)</text>
+<line x1="475" y1="162" x2="805" y2="162" stroke="#6ee7bc" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="640" y="206" fill="#f4f7ff" font-size="20" text-anchor="middle">16, 18, [19], 20, 500</text>
+<text x="640" y="248" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">Median = 19.0 C</text>
+<text x="640" y="290" fill="#bccce2" font-size="18" text-anchor="middle">Stays calm near real days</text>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">Sort the numbers first: the middle number ignores extreme spikes.</text>
+</svg>

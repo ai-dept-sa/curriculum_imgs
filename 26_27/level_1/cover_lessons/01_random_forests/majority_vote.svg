@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="rf02-title rf02-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="rf02-title">How majority voting picks the winner</title>
+<desc id="rf02-desc">Five judges drop votes into Yes or No boxes. The larger tally wins.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">How majority voting picks the winner</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="35" y="108" width="138" height="108" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.055;0.110;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="104" y="152" fill="#bccce2" font-size="18" text-anchor="middle">Judge 1</text>
+<text x="104" y="190" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">Yes</text>
+</g>
+<g data-role="panel">
+<rect x="198" y="108" width="138" height="108" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.229;0.284;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="267" y="152" fill="#bccce2" font-size="18" text-anchor="middle">Judge 2</text>
+<text x="267" y="190" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">Yes</text>
+</g>
+<g data-role="panel">
+<rect x="361" y="108" width="138" height="108" rx="12" fill="#15253e" stroke="#f6a9c7" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.403;0.458;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="430" y="152" fill="#bccce2" font-size="18" text-anchor="middle">Judge 3</text>
+<text x="430" y="190" fill="#f6a9c7" font-size="22" text-anchor="middle" font-weight="700">No</text>
+</g>
+<g data-role="panel">
+<rect x="524" y="108" width="138" height="108" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.577;0.632;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="593" y="152" fill="#bccce2" font-size="18" text-anchor="middle">Judge 4</text>
+<text x="593" y="190" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">Yes</text>
+</g>
+<g data-role="panel">
+<rect x="687" y="108" width="138" height="108" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.751;0.806;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="756" y="152" fill="#bccce2" font-size="18" text-anchor="middle">Judge 5</text>
+<text x="756" y="190" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">Yes</text>
+</g>
+<g data-role="panel">
+<rect x="120" y="240" width="620" height="84" rx="12" fill="#15253e" stroke="#ffd38a" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.838;0.893;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="430" y="278" fill="#ffd38a" font-size="21" text-anchor="middle" font-weight="700">Tally: 4 Yes vs 1 No  -&gt;  Final answer: Callback (1)</text>
+<text x="430" y="310" fill="#f4f7ff" font-size="18" text-anchor="middle">One weak judge cannot ruin the team decision.</text>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">Count the Yes and No votes. The higher count wins.</text>
+</svg>

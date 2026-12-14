@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="pirate-prediction-title pirate-prediction-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="pirate-prediction-title">Sea encounters</title>
+<desc id="pirate-prediction-desc">The AI model takes encounter as its feature and predicts best action as its target.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">Sea encounters</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="30" y="106" width="235" height="219" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<text x="147" y="143" fill="#6ee7bc" font-size="23" text-anchor="middle" font-weight="700">Feature</text>
+<line x1="50" y1="156" x2="245" y2="156" stroke="#6ee7bc" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="101" y="170" width="92" height="78" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<g data-role="connected-marks">
+<line x1="118" y1="192" x2="137" y2="185" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="137" y1="185" x2="156" y2="192" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="156" y1="192" x2="176" y2="185" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="176" y1="185" x2="176" y2="224" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="176" y1="224" x2="156" y2="231" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="156" y1="231" x2="137" y2="224" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="137" y1="224" x2="118" y2="231" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="118" y1="231" x2="118" y2="192" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="137" y1="185" x2="137" y2="224" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="156" y1="192" x2="156" y2="231" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="143" y1="205" x2="149" y2="199" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="143" y1="199" x2="149" y2="205" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+<circle cx="127" cy="218" r="2.5" fill="#6ee7bc">
+</circle>
+<circle cx="147" cy="216" r="2.5" fill="#6ee7bc">
+</circle>
+<circle cx="164" cy="208" r="2.5" fill="#6ee7bc">
+</circle>
+<circle cx="169" cy="200" r="2.5" fill="#6ee7bc">
+</circle>
+</g>
+</g>
+<text x="147" y="279" fill="#f4f7ff" font-size="23" text-anchor="middle" font-weight="700">Encounter</text>
+<text x="147" y="306" fill="#bccce2" font-size="19" text-anchor="middle">size and angle</text>
+</g>
+<g data-role="panel">
+<rect x="595" y="106" width="235" height="219" rx="12" fill="#15253e" stroke="#ffd38a" stroke-width="2"/>
+<text x="712" y="143" fill="#ffd38a" font-size="23" text-anchor="middle" font-weight="700">Target</text>
+<line x1="615" y1="156" x2="810" y2="156" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="666" y="170" width="92" height="78" rx="12" fill="#15253e" stroke="#ffd38a" stroke-width="2"/>
+<g data-role="connected-marks">
+<line x1="685" y1="225" x2="741" y2="225" stroke="#ffd38a" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="685" y1="225" x2="730" y2="185" stroke="#ffd38a" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="705" y1="225" x2="704" y2="219" stroke="#ffd38a" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="704" y1="219" x2="700" y2="213" stroke="#ffd38a" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="721" y1="186" x2="730" y2="185" stroke="#ffd38a" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="730" y1="185" x2="730" y2="194" stroke="#ffd38a" stroke-width="3" stroke-linecap="round">
+</line>
+<circle cx="685" cy="225" r="4" fill="#ffd38a">
+</circle>
+</g>
+</g>
+<text x="712" y="279" fill="#f4f7ff" font-size="23" text-anchor="middle" font-weight="700">Best action</text>
+<text x="712" y="306" fill="#bccce2" font-size="19" text-anchor="middle">sailing choice</text>
+</g>
+<g data-role="connected-marks">
+<line x1="275" y1="219" x2="335" y2="219" stroke="#6ee7bc" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="324" y1="227" x2="335" y2="219" stroke="#6ee7bc" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="324" y1="211" x2="335" y2="219" stroke="#6ee7bc" stroke-width="4" stroke-linecap="round">
+</line>
+</g>
+<g data-role="connected-marks">
+<line x1="430" y1="134" x2="430" y2="156" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+<circle cx="430" cy="131" r="8" fill="#6ee7bc">
+</circle>
+</g>
+<rect x="347" y="185" width="19" height="38" rx="9" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<rect x="494" y="185" width="19" height="38" rx="9" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<g data-role="panel">
+<rect x="372" y="161" width="116" height="83" rx="16" fill="#8cb9ff" stroke="#8cb9ff" stroke-width="2"/>
+<g data-role="panel">
+<rect x="380" y="169" width="100" height="67" rx="12" fill="#0c182c" stroke="#8cb9ff" stroke-width="2"/>
+<circle cx="405" cy="193" r="8" fill="#8cb9ff">
+</circle>
+<circle cx="455" cy="193" r="8" fill="#8cb9ff">
+</circle>
+<circle cx="391" cy="210" r="4" fill="#f6a9c7">
+</circle>
+<circle cx="469" cy="210" r="4" fill="#f6a9c7">
+</circle>
+<g data-role="connected-marks">
+<line x1="416" y1="212" x2="422" y2="219" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="422" y1="219" x2="438" y2="219" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+<line x1="438" y1="219" x2="444" y2="212" stroke="#6ee7bc" stroke-width="3" stroke-linecap="round">
+</line>
+</g>
+</g>
+</g>
+<g data-role="panel">
+<rect x="393" y="253" width="74" height="37" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<circle cx="413" cy="271" r="5" fill="#6ee7bc">
+</circle>
+<circle cx="430" cy="271" r="5" fill="#8cb9ff">
+</circle>
+<circle cx="447" cy="271" r="5" fill="#ffd38a">
+</circle>
+</g>
+<text x="430" y="320" fill="#8cb9ff" font-size="24" text-anchor="middle" font-weight="700">AI model</text>
+<g data-role="connected-marks">
+<line x1="525" y1="219" x2="585" y2="219" stroke="#ffd38a" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="574" y1="227" x2="585" y2="219" stroke="#ffd38a" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="574" y1="211" x2="585" y2="219" stroke="#ffd38a" stroke-width="4" stroke-linecap="round">
+</line>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">The model uses the feature to predict the target.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="d06a-title d06a-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="d06a-title">Keep training and test data apart</title>
+<desc id="d06a-desc">Four rows go into the training set. Two different rows go into the test set.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">Keep training and test data apart</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="30" y="102" width="476" height="214" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<text x="51" y="143" fill="#8cb9ff" font-size="25" text-anchor="start" font-weight="700">Training set</text>
+<text x="51" y="178" fill="#f4f7ff" font-size="18" text-anchor="start">Use these rows to fit the model.</text>
+<g data-role="panel">
+<rect x="51" y="215" width="88" height="58" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="95" y="251" fill="#8cb9ff" font-size="18" text-anchor="middle" font-weight="700">Row 1</text>
+</g>
+<g data-role="panel">
+<rect x="156" y="215" width="88" height="58" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="200" y="251" fill="#8cb9ff" font-size="18" text-anchor="middle" font-weight="700">Row 2</text>
+</g>
+<g data-role="panel">
+<rect x="261" y="215" width="88" height="58" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="305" y="251" fill="#8cb9ff" font-size="18" text-anchor="middle" font-weight="700">Row 3</text>
+</g>
+<g data-role="panel">
+<rect x="366" y="215" width="88" height="58" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="410" y="251" fill="#8cb9ff" font-size="18" text-anchor="middle" font-weight="700">Row 4</text>
+</g>
+</g>
+<g data-role="panel">
+<rect x="526" y="102" width="304" height="214" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<text x="547" y="143" fill="#6ee7bc" font-size="25" text-anchor="start" font-weight="700">Test set</text>
+<text x="547" y="178" fill="#f4f7ff" font-size="18" text-anchor="start">Check the model on these rows.</text>
+<g data-role="panel">
+<rect x="547" y="215" width="88" height="58" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="591" y="251" fill="#6ee7bc" font-size="18" text-anchor="middle" font-weight="700">Row 5</text>
+</g>
+<g data-role="panel">
+<rect x="652" y="215" width="88" height="58" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="696" y="251" fill="#6ee7bc" font-size="18" text-anchor="middle" font-weight="700">Row 6</text>
+</g>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">Use different examples for training and testing.</text>
+</svg>

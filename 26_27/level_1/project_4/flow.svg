@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="705" viewBox="0 0 860 705" role="img" aria-labelledby="flow-title flow-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="flow-title">Check a network score</title>
+<desc id="flow-desc">Check a network score Read examples Check labels Both labels present? Split the rows Scale inputs Train a network Validate scores Useful on new data? Adjust training Test and play</desc>
+<rect width="860" height="705" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">Check a network score</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="57" y="143" width="216" height="62" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<text x="165" y="181" fill="#f4f7ff" font-size="20" text-anchor="middle" font-weight="700">Read examples</text>
+</g>
+<g data-role="panel">
+<rect x="322" y="143" width="216" height="62" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<text x="430" y="181" fill="#f4f7ff" font-size="20" text-anchor="middle" font-weight="700">Check labels</text>
+</g>
+<g data-role="panel">
+<rect x="587" y="294" width="216" height="62" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<text x="695" y="332" fill="#f4f7ff" font-size="20" text-anchor="middle" font-weight="700">Scale inputs</text>
+</g>
+<g data-role="panel">
+<rect x="322" y="294" width="216" height="62" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<text x="430" y="332" fill="#f4f7ff" font-size="20" text-anchor="middle" font-weight="700">Scale inputs</text>
+</g>
+<g data-role="panel">
+<rect x="57" y="294" width="216" height="62" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<text x="165" y="332" fill="#f4f7ff" font-size="20" text-anchor="middle" font-weight="700">Train a network</text>
+</g>
+<g data-role="panel">
+<rect x="57" y="444" width="216" height="62" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<text x="165" y="482" fill="#f4f7ff" font-size="20" text-anchor="middle" font-weight="700">Validate scores</text>
+</g>
+<g data-role="panel">
+<rect x="587" y="444" width="216" height="62" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<text x="695" y="482" fill="#f4f7ff" font-size="20" text-anchor="middle" font-weight="700">Test and play</text>
+</g>
+<g data-role="panel">
+<rect x="322" y="564" width="216" height="62" rx="12" fill="#15253e" stroke="#f6a9c7" stroke-width="2"/>
+<text x="430" y="602" fill="#f4f7ff" font-size="20" text-anchor="middle" font-weight="700">Adjust training</text>
+</g>
+<g data-role="connected-marks">
+<line x1="695" y1="122" x2="807" y2="174" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="807" y1="174" x2="695" y2="226" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="695" y1="226" x2="583" y2="174" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="583" y1="174" x2="695" y2="122" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<text x="695" y="175" fill="#f4f7ff" font-size="19" text-anchor="middle" font-weight="700">Both labels</text>
+<text x="695" y="197" fill="#f4f7ff" font-size="19" text-anchor="middle" font-weight="700">present?</text>
+<g data-role="connected-marks">
+<line x1="430" y1="423" x2="542" y2="475" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="542" y1="475" x2="430" y2="527" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="430" y1="527" x2="318" y2="475" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="318" y1="475" x2="430" y2="423" stroke="#ffd38a" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<text x="430" y="476" fill="#f4f7ff" font-size="19" text-anchor="middle" font-weight="700">Useful on</text>
+<text x="430" y="498" fill="#f4f7ff" font-size="19" text-anchor="middle" font-weight="700">new data?</text>
+<g data-role="connected-marks">
+<line x1="278" y1="174" x2="317" y2="174" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="306" y1="182" x2="317" y2="174" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="306" y1="166" x2="317" y2="174" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+</g>
+<g data-role="connected-marks">
+<line x1="543" y1="174" x2="578" y2="174" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="567" y1="182" x2="578" y2="174" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="567" y1="166" x2="578" y2="174" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+</g>
+<g data-role="connected-marks">
+<line x1="582" y1="325" x2="543" y2="325" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="554" y1="317" x2="543" y2="325" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="554" y1="333" x2="543" y2="325" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+</g>
+<g data-role="connected-marks">
+<line x1="317" y1="325" x2="278" y2="325" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="289" y1="317" x2="278" y2="325" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="289" y1="333" x2="278" y2="325" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+</g>
+<g data-role="connected-marks">
+<line x1="165" y1="361" x2="165" y2="439" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="157" y1="428" x2="165" y2="439" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="173" y1="428" x2="165" y2="439" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+</g>
+<g data-role="connected-marks">
+<line x1="278" y1="475" x2="313" y2="475" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="302" y1="483" x2="313" y2="475" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="302" y1="467" x2="313" y2="475" stroke="#8cb9ff" stroke-width="4" stroke-linecap="round">
+</line>
+</g>
+<g data-role="connected-marks">
+<line x1="695" y1="231" x2="695" y2="289" stroke="#6ee7bc" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="687" y1="278" x2="695" y2="289" stroke="#6ee7bc" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="703" y1="278" x2="695" y2="289" stroke="#6ee7bc" stroke-width="4" stroke-linecap="round">
+</line>
+</g>
+<text x="713" y="267" fill="#6ee7bc" font-size="18" text-anchor="start" font-weight="700">Yes</text>
+<g data-role="connected-marks">
+<line x1="695" y1="117" x2="695" y2="106" stroke="#f6a9c7" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="695" y1="106" x2="430" y2="106" stroke="#f6a9c7" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="430" y1="106" x2="430" y2="138" stroke="#f6a9c7" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="422" y1="127" x2="430" y2="138" stroke="#f6a9c7" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="438" y1="127" x2="430" y2="138" stroke="#f6a9c7" stroke-width="4" stroke-linecap="round">
+</line>
+</g>
+<text x="563" y="98" fill="#f6a9c7" font-size="18" text-anchor="middle" font-weight="700">No</text>
+<g data-role="connected-marks">
+<line x1="547" y1="475" x2="582" y2="475" stroke="#6ee7bc" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="571" y1="483" x2="582" y2="475" stroke="#6ee7bc" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="571" y1="467" x2="582" y2="475" stroke="#6ee7bc" stroke-width="4" stroke-linecap="round">
+</line>
+</g>
+<text x="564" y="462" fill="#6ee7bc" font-size="18" text-anchor="middle" font-weight="700">Yes</text>
+<g data-role="connected-marks">
+<line x1="430" y1="532" x2="430" y2="559" stroke="#f6a9c7" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="422" y1="548" x2="430" y2="559" stroke="#f6a9c7" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="438" y1="548" x2="430" y2="559" stroke="#f6a9c7" stroke-width="4" stroke-linecap="round">
+</line>
+</g>
+<text x="448" y="552" fill="#f6a9c7" font-size="18" text-anchor="start" font-weight="700">No</text>
+<g data-role="connected-marks">
+<line x1="317" y1="595" x2="30" y2="595" stroke="#f6a9c7" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="30" y1="595" x2="30" y2="325" stroke="#f6a9c7" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="30" y1="325" x2="52" y2="325" stroke="#f6a9c7" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="41" y1="333" x2="52" y2="325" stroke="#f6a9c7" stroke-width="4" stroke-linecap="round">
+</line>
+<line x1="41" y1="317" x2="52" y2="325" stroke="#f6a9c7" stroke-width="4" stroke-linecap="round">
+</line>
+</g>
+<line x1="30" y1="655" x2="830" y2="655" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="686" fill="#bccce2" font-size="19" text-anchor="start">Follow the arrows from each decision to the next step.</text>
+</svg>

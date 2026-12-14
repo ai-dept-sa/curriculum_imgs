@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="d02a-title d02a-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="d02a-title">Rows, columns, features and labels</title>
+<desc id="d02a-desc">A plant dataset has two rows. Light and water are features, and height is the label.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">Rows, columns, features and labels</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="42" y="127" fill="#bccce2" font-size="22" text-anchor="start" font-weight="700">Columns</text>
+<text x="419" y="127" fill="#8cb9ff" font-size="22" text-anchor="middle" font-weight="700">Features</text>
+<text x="726" y="127" fill="#6ee7bc" font-size="22" text-anchor="middle" font-weight="700">Label</text>
+<g data-role="panel">
+<rect x="38" y="147" width="158" height="48" rx="12" fill="#15253e" stroke="#f4f7ff" stroke-width="2"/>
+<text x="117.0" y="178" fill="#f4f7ff" font-size="20" text-anchor="middle" font-weight="700">Row</text>
+</g>
+<g data-role="panel">
+<rect x="212" y="147" width="219" height="48" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<text x="321.5" y="178" fill="#8cb9ff" font-size="20" text-anchor="middle" font-weight="700">Light (hours)</text>
+</g>
+<g data-role="panel">
+<rect x="446" y="147" width="169" height="48" rx="12" fill="#15253e" stroke="#8cb9ff" stroke-width="2"/>
+<text x="530.5" y="178" fill="#8cb9ff" font-size="20" text-anchor="middle" font-weight="700">Water (ml)</text>
+</g>
+<g data-role="panel">
+<rect x="630" y="147" width="192" height="48" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<text x="726.0" y="178" fill="#6ee7bc" font-size="20" text-anchor="middle" font-weight="700">Height (cm)</text>
+</g>
+<g data-role="panel">
+<rect x="38" y="208" width="158" height="48" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="117.0" y="239" fill="#f4f7ff" font-size="20" text-anchor="middle">Plant 1</text>
+</g>
+<g data-role="panel">
+<rect x="212" y="208" width="219" height="48" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="321.5" y="239" fill="#f4f7ff" font-size="20" text-anchor="middle">4</text>
+</g>
+<g data-role="panel">
+<rect x="446" y="208" width="169" height="48" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="530.5" y="239" fill="#f4f7ff" font-size="20" text-anchor="middle">30</text>
+</g>
+<g data-role="panel">
+<rect x="630" y="208" width="192" height="48" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="726.0" y="239" fill="#f4f7ff" font-size="20" text-anchor="middle">8</text>
+</g>
+<g data-role="panel">
+<rect x="38" y="269" width="158" height="48" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="117.0" y="300" fill="#f4f7ff" font-size="20" text-anchor="middle">Plant 2</text>
+</g>
+<g data-role="panel">
+<rect x="212" y="269" width="219" height="48" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="321.5" y="300" fill="#f4f7ff" font-size="20" text-anchor="middle">7</text>
+</g>
+<g data-role="panel">
+<rect x="446" y="269" width="169" height="48" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="530.5" y="300" fill="#f4f7ff" font-size="20" text-anchor="middle">45</text>
+</g>
+<g data-role="panel">
+<rect x="630" y="269" width="192" height="48" rx="12" fill="#15253e" stroke="#385371" stroke-width="2"/>
+<text x="726.0" y="300" fill="#f4f7ff" font-size="20" text-anchor="middle">14</text>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">One row holds one example. The label is what the model predicts.</text>
+</svg>

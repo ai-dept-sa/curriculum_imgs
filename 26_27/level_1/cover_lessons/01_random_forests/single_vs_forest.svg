@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="rf01-title rf01-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="rf01-title">One judge vs a team of judges</title>
+<desc id="rf01-desc">One decision tree can wobble. Five trees vote together for a steadier call.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">One judge vs a team of judges</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="30" y="100" width="340" height="224" rx="12" fill="#15253e" stroke="#f6a9c7" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.055;0.110;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="200" y="140" fill="#f6a9c7" font-size="23" text-anchor="middle" font-weight="700">1 Single Tree</text>
+<line x1="55" y1="162" x2="345" y2="162" stroke="#f6a9c7" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="200" y="208" fill="#f4f7ff" font-size="19" text-anchor="middle">Sees one noisy clue</text>
+<text x="200" y="250" fill="#f6a9c7" font-size="20" text-anchor="middle" font-weight="700">Guess: No (1 mistake!)</text>
+<text x="200" y="294" fill="#bccce2" font-size="18" text-anchor="middle">Easy to fool</text>
+</g>
+<g data-role="connected-marks">
+<line x1="385" y1="212" x2="445" y2="212" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.333;0.388;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+</line>
+<line x1="438" y1="206" x2="445" y2="212" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+<line x1="438" y1="218" x2="445" y2="212" stroke="#8cb9ff" stroke-width="2" stroke-linecap="round">
+</line>
+</g>
+<g data-role="panel">
+<rect x="460" y="100" width="370" height="224" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.577;0.632;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="645" y="140" fill="#6ee7bc" font-size="23" text-anchor="middle" font-weight="700">5 Trees (Random Forest)</text>
+<line x1="485" y1="162" x2="805" y2="162" stroke="#6ee7bc" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="645" y="208" fill="#f4f7ff" font-size="19" text-anchor="middle">Votes: Yes Yes No Yes Yes</text>
+<text x="645" y="250" fill="#6ee7bc" font-size="20" text-anchor="middle" font-weight="700">Majority: Yes (4 to 1)</text>
+<text x="645" y="294" fill="#bccce2" font-size="18" text-anchor="middle">Mistakes get outvoted</text>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">A Random Forest combines many trees and takes the majority vote.</text>
+</svg>

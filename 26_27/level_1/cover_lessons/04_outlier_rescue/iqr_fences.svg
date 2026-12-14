@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" role="img" aria-labelledby="or02-title or02-desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="or02-title">Building 1.5x IQR safety fences</title>
+<desc id="or02-desc">Q1 and Q3 mark the middle half. Anything outside the two fences is flagged.</desc>
+<rect width="860" height="392" rx="22" fill="#0c182c" data-role="background"/>
+<text x="30" y="53" fill="#f4f7ff" font-size="31" text-anchor="start" font-weight="700">Building 1.5x IQR safety fences</text>
+<line x1="30" y1="75" x2="830" y2="75" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<g data-role="panel">
+<rect x="40" y="108" width="175" height="204" rx="12" fill="#15253e" stroke="#f6a9c7" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.055;0.110;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="127" y="148" fill="#f6a9c7" font-size="21" text-anchor="middle" font-weight="700">Too Low</text>
+<line x1="60" y1="168" x2="195" y2="168" stroke="#f6a9c7" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="127" y="215" fill="#f4f7ff" font-size="19" text-anchor="middle">Below</text>
+<text x="127" y="250" fill="#f6a9c7" font-size="18" text-anchor="middle" font-weight="700">Q1 - 1.5*IQR</text>
+<text x="127" y="288" fill="#bccce2" font-size="18" text-anchor="middle">-999 C caught!</text>
+</g>
+<g data-role="panel">
+<rect x="245" y="108" width="370" height="204" rx="12" fill="#15253e" stroke="#6ee7bc" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.368;0.423;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="430" y="148" fill="#6ee7bc" font-size="21" text-anchor="middle" font-weight="700">Safe Zone (Normal Days)</text>
+<line x1="265" y1="168" x2="595" y2="168" stroke="#6ee7bc" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="430" y="215" fill="#f4f7ff" font-size="19" text-anchor="middle">Q1  ----  Median  ----  Q3</text>
+<text x="430" y="250" fill="#ffd38a" font-size="19" text-anchor="middle" font-weight="700">IQR = Q3 - Q1</text>
+<text x="430" y="288" fill="#bccce2" font-size="18" text-anchor="middle">Clean temperatures kept here</text>
+</g>
+<g data-role="panel">
+<rect x="645" y="108" width="175" height="204" rx="12" fill="#15253e" stroke="#f6a9c7" stroke-width="2"/>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.664;0.719;0.94;1" dur="8s" begin="0s" repeatCount="indefinite"/>
+<text x="732" y="148" fill="#f6a9c7" font-size="21" text-anchor="middle" font-weight="700">Too High</text>
+<line x1="665" y1="168" x2="800" y2="168" stroke="#f6a9c7" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="732" y="215" fill="#f4f7ff" font-size="19" text-anchor="middle">Above</text>
+<text x="732" y="250" fill="#f6a9c7" font-size="18" text-anchor="middle" font-weight="700">Q3 + 1.5*IQR</text>
+<text x="732" y="288" fill="#bccce2" font-size="18" text-anchor="middle">500 C caught!</text>
+</g>
+<line x1="30" y1="344" x2="830" y2="344" stroke="#385371" stroke-width="2" stroke-linecap="round">
+</line>
+<text x="30" y="375" fill="#bccce2" font-size="19" text-anchor="start">Points outside the lower or upper fence are flagged as outliers.</text>
+</svg>
